@@ -1,0 +1,296 @@
+\section{The norm-5 mirror, the Weber orbit, and the proof of the main theorem}\label{sec:weber}
+
+Throughout this section the hypotheses of \cref{thm:main} are in force, and we
+keep the notation $f_j$, $d_j$, $\Lambda_k$, $R_j$, $Y_j$, $\sigma$ of
+\cref{sec:ramified-transform}. We put $h=4M$.
+
+\begin{lemma}[Shape of the discriminant]\label{lem:shape}
+There is a prime $\ell\equiv3\pmod4$, $\ell\neq3$, with $D=-5\ell$. In particular
+$3\nmid D$, and the real genus field contained in $H$ is $\Q(\sqrt5)$.
+\end{lemma}
+
+\begin{proof}
+The cyclic group $C_{4M}$ has $2$-rank one, so by genus theory $D$ has exactly
+two prime-discriminant factors. One of them is $5$. Because $D/5$ is odd, the
+other is a negative odd prime discriminant $-\ell$ with $\ell\equiv3\pmod4$. If
+$\ell=3$, then $D=-15$ and $h(D)=2$, contrary to $h(D)=4M\ge4$. The genus field
+is $\Q(\sqrt5,\sqrt{-\ell})$, whose maximal real subfield is $\Q(\sqrt5)$.
+\end{proof}
+
+\subsection{The Rogers--Ramanujan mirror}
+Write $D=-5n$ with $n=\ell$ as in \cref{lem:shape}. The class of the ramified
+prime above $5$ is $\p=g^{2M}$ and $d_0=\log(F(\p)/F(1))$. \Cref{fact:Ramanathan}
+therefore gives the following.
+
+\begin{proposition}\label{prop:ramanathan}
+With $\RC_n=S(e^{-\pi/\sqrt{5n}})^{-5}+11-S(e^{-\pi/\sqrt{5n}})^5$,
+\[
+  \RC_n=5\sqrt5\,e^{-3d_0}
+  =5\sqrt5\exp\Bigl(-\frac3M\sum_{\substack{1\le k<2M\\k\text{ odd}}}\Lambda_k\Bigr).
+\]
+\end{proposition}
+
+\begin{proof}
+The first equality is \cref{fact:Ramanathan}; the second is
+\eqref{eq:cosine-forward} with $j=0$.
+\end{proof}
+
+Thus the Rogers--Ramanujan singular value sees the average of all odd
+character modes. Conversely, $S(e^{-\pi/\sqrt{5n}})$ is recovered from $\RC_n$:
+putting $t=S^5$, the relation $t^{-1}+11-t=\RC_n$ gives
+\begin{equation}\label{eq:S-from-C}
+  S\bigl(e^{-\pi/\sqrt{5n}}\bigr)=\Bigl(\frac{11-\RC_n+\sqrt{(11-\RC_n)^2+4}}{2}\Bigr)^{1/5}.
+\end{equation}
+
+\subsection{The whole mirror vector as one level-5 Weber orbit}
+The ramified prime that produces the Rogers--Ramanujan mirror in fact realizes
+every mirror of the cosine transform.
+
+\begin{theorem}[Level-5 realization of the cyclic mirrors]\label{thm:level5}
+Choose a $5$-system $[A_j,B_j,C_j]$, $j\in\Z/h\Z$, with $[A_j,B_j,C_j]$ in the
+class $g^j$, and put $\tau_j=(-B_j+\sqrt D)/(2A_j)$. Then for $0\le j<M$
+\begin{equation}\label{eq:level5}
+  R_j=\frac{F(g^{2M-j})}{F(g^j)}=\frac1{\sqrt5}\Bigl|\frac{\eta(\tau_j/5)}{\eta(\tau_j)}\Bigr|^2
+  =\frac{|\wf(\tau_j)|^2}{\sqrt5},
+\end{equation}
+equivalently $d_j=2\log|\wf(\tau_j)|-\tfrac12\log5$. Moreover
+$Z_j=\wf(\tau_j)^6\in H$, and
+\begin{equation}\label{eq:R6}
+  R_j^6=\frac{Z_j\ol{Z_j}}{125},
+\end{equation}
+so all mirror ratios are algebraic.
+\end{theorem}
+
+\begin{proof}
+The point $\tau_j/5$ is the CM point of $[5A_j,B_j,C_j/5]$, which is again
+primitive of discriminant $D$. As an ideal class it is the product of $g^j$
+with the ramified class $\p=g^{2M}$, so it represents $g^{j+2M}$. Since
+$5A_j$ and $A_j$ are the leading coefficients,
+\[
+  \frac{F(g^{j+2M})}{F(g^j)}=\frac{|\eta(\tau_j/5)|^2/\sqrt{5A_j}}{|\eta(\tau_j)|^2/\sqrt{A_j}}
+  =\frac1{\sqrt5}\Bigl|\frac{\eta(\tau_j/5)}{\eta(\tau_j)}\Bigr|^2 .
+\]
+Because $F(A)=F(A^{-1})$ and $-(j+2M)\equiv2M-j\pmod{4M}$, the left side is
+$R_j$. The statement $Z_j\in H$ is \cref{fact:EM}(a).
+\end{proof}
+
+\begin{remark}\label{rem:one-orbit}
+The Rogers--Ramanujan quantity corresponds only to $j=0$, but
+\cref{thm:level5} shows that the remaining non-genus modes do not require
+unrelated modular functions: they are other points of the same level-$5$
+generalized-Weber orbit. The cyclic cosine transform and Ramanathan's norm-$5$
+construction are two aspects of a single CM mechanism.
+\end{remark}
+
+\subsection{Primitive powered mirrors from Fourier nonvanishing}
+The degree pattern can be pushed considerably further without any
+class-polynomial computation. The useful algebraic object is first the powered
+mirror $R_j^6$, whose membership in $H$ follows from \eqref{eq:R6}; the
+Murty--Murty invariants of \cref{fact:MM} supply primitivity. For $t\in\Z/h\Z$
+put
+\[
+  \varpi_t=f_{t+2M}-f_t ,
+\]
+so that $R_j=e^{\varpi_j}$ for $0\le j<M$ (again by $F(A)=F(A^{-1})$).
+
+\begin{theorem}[Primitive powered mirrors]\label{thm:powered}
+For $0\le j<M$,
+\begin{equation}\label{eq:powered-field}
+  \Q(R_j^6)=H^{\langle c\rangle},\qquad [\Q(R_j^6):\Q]=h .
+\end{equation}
+Moreover, if $\mathcal B_j=R_j^{24}$ and $T_j=\mathcal B_j+\mathcal B_j^{-1}$, then
+\begin{equation}\label{eq:powered-trace}
+  \Q(T_j)=H^{\langle c,\sigma^{2M}\rangle},\qquad [\Q(T_j):\Q]=\frac h2,\qquad
+  [\Q(\sqrt5,T_j):\Q(\sqrt5)]=\frac h4 .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Let $\zeta=e^{2\pi i/h}$. By \eqref{eq:KLF},
+$\Lambda_k=-\sum_{t}\zeta^{kt}f_t$, and therefore
+\begin{equation}\label{eq:varpi-fourier}
+  \sum_{t=0}^{h-1}\varpi_t\zeta^{kt}=\bigl(1-(-1)^k\bigr)\Lambda_k .
+\end{equation}
+In particular $\sum_t\varpi_t\zeta^t=2\Lambda_1\neq0$ by \cref{fact:nonvanishing}.
+
+Define $\mathcal Q_j=\G(g^{j+2M})/\G(g^j)\in H$ and
+$\mathcal B_j^{*}=\mathcal Q_j\ol{\mathcal Q_j}\in H^{\langle c\rangle}$. By
+\cref{fact:MM}, $\mathcal B_j^*=R_j^{24}=\mathcal B_j$ and
+$\log|\mathcal Q_j^{\sigma^i}|=12\varpi_{j+i}$. Since $c\sigma^i=\sigma^{-i}c$,
+\begin{equation}\label{eq:ell-i}
+  \ell_i:=\log\bigl|\mathcal B_j^{\sigma^i}\bigr|=12\bigl(\varpi_{j+i}+\varpi_{j-i}\bigr).
+\end{equation}
+Taking the first finite Fourier coefficient and using \eqref{eq:varpi-fourier}
+together with $\Lambda_{-1}=\Lambda_1$ gives
+\begin{equation}\label{eq:first-coefficient}
+  \sum_{i=0}^{h-1}\ell_i\zeta^i=48\Lambda_1\cos\frac{2\pi j}{h},
+\end{equation}
+which is nonzero because $0\le j<M$ makes the cosine positive.
+
+Suppose $\mathcal B_j^{\sigma^s}=\mathcal B_j$. Applying $\sigma^i$ shows that
+$(\ell_i)$ is periodic with shift $s$; a nonzero first Fourier coefficient is
+invariant under that shift only if $\zeta^s=1$. Hence no nontrivial rotation
+fixes $\mathcal B_j$. Since $c$ fixes $\mathcal B_j$, and a reflection $c\sigma^s$
+fixes it only when the rotation $\sigma^s$ does,
+$\Stab_{\Gal(H/\Q)}(\mathcal B_j)=\langle c\rangle$, i.e.
+\begin{equation}\label{eq:B-field}
+  \Q(\mathcal B_j)=H^{\langle c\rangle}.
+\end{equation}
+By \eqref{eq:R6}, $R_j^6\in H^{\langle c\rangle}$; since
+$\mathcal B_j=(R_j^6)^4$ we get
+$H^{\langle c\rangle}=\Q(\mathcal B_j)\subseteq\Q(R_j^6)\subseteq H^{\langle c\rangle}$,
+proving \eqref{eq:powered-field}.
+
+For the reciprocal trace, \cref{fact:MM} gives
+$\mathcal Q_j^{\sigma^{2M}}=\mathcal Q_j^{-1}$ (indeed
+$\G(g^{j+4M})=\G(g^j)$), and since $\sigma^{2M}$ commutes with $c$,
+$\mathcal B_j^{\sigma^{2M}}=\mathcal B_j^{-1}$. Thus $T_j$ is fixed by $c$ and
+$\sigma^{2M}$. Conversely, a rotation fixing $T_j$ sends $\mathcal B_j$ to one of
+the roots $\mathcal B_j^{\pm1}$ of $X^2-T_jX+1$, and the primitivity just proved
+forces it to be $1$ or $\sigma^{2M}$. Hence $\Stab(T_j)=\langle c,\sigma^{2M}\rangle$.
+
+Finally, $\Cl(K)/\Cl(K)^2\simeq C_2$, so genus theory gives a unique nontrivial
+genus character, with kernel $\langle\sigma^2\rangle$; by \cref{lem:shape} the
+real genus field $\Q(\sqrt5)$ is the fixed field of $\langle c,\sigma^2\rangle$.
+Because $2M$ is even, $\langle c,\sigma^{2M}\rangle\subseteq\langle c,\sigma^2\rangle$,
+so $\Q(\sqrt5)\subseteq\Q(T_j)$ and the last degree is $h/4$.
+\end{proof}
+
+\begin{corollary}[The sixth-power reciprocal trace]\label{cor:sixth}
+Put $U_j=R_j^6$ and $\Theta_j=U_j+U_j^{-1}$. Then $U_j^{\sigma^{2M}}=U_j^{-1}$,
+\begin{equation}\label{eq:sixth-trace}
+  \Q(\Theta_j)=H^{\langle c,\sigma^{2M}\rangle}=\Q(R_j^{24}+R_j^{-24}),
+\end{equation}
+and $[\Q(\Theta_j):\Q]=h/2$, $[\Q(\sqrt5,\Theta_j):\Q(\sqrt5)]=h/4$.
+\end{corollary}
+
+\begin{proof}
+By \cref{thm:powered}, $(U_j^{\sigma^{2M}})^4=\mathcal B_j^{\sigma^{2M}}=U_j^{-4}$.
+The half-turn commutes with $c$, and by \eqref{eq:R6}, in the fixed complex
+embedding,
+$U_j^{\sigma^{2M}}=Z_j^{\sigma^{2M}}\ol{Z_j^{\sigma^{2M}}}/125>0$. Since $U_j^{-1}>0$,
+uniqueness of positive fourth roots gives
+\begin{equation}\label{eq:U-halfturn}
+  U_j^{\sigma^{2M}}=U_j^{-1}.
+\end{equation}
+A rotation fixing $\Theta_j$ sends the primitive element $U_j$ to $U_j^{\pm1}$,
+hence is $1$ or $\sigma^{2M}$; reflections are handled as in
+\cref{thm:powered}. This proves the first equality in \eqref{eq:sixth-trace},
+the second follows from \eqref{eq:powered-trace}, and the degrees follow as
+before.
+\end{proof}
+
+\begin{theorem}[Square-powered mirrors and the residual obstruction]\label{thm:square}
+For $0\le j<M$,
+\begin{equation}\label{eq:square}
+  \Q(R_j^2)=H^{\langle c\rangle},\qquad \Q(Y_j^2)=H^{\langle c,\sigma^{2M}\rangle},
+\end{equation}
+so $[\Q(R_j^2):\Q]=h$, $[\Q(Y_j^2):\Q]=h/2$ and
+$[\Q(\sqrt5,Y_j^2):\Q(\sqrt5)]=h/4$. Hence, a priori,
+\[
+  [\Q(R_j):\Q]\in\{h,2h\},\qquad [\Q(Y_j):\Q]\in\{h/2,h\},\qquad
+  [\Q(\sqrt5,Y_j):\Q(\sqrt5)]\in\{h/4,h/2\}.
+\]
+\end{theorem}
+
+\begin{proof}
+By \cref{lem:shape}, $3\nmid D$. Choose a $15$-system; it is also a $5$-system
+(as $15\mid B$ and $B$ is odd, $B\equiv5\pmod{10}$), so \eqref{eq:level5} still
+applies to its CM points $\tau_j$. By \cref{fact:EM}(b),
+$W_j=\wf(\tau_j)^2\in H$, and
+\[
+  V_j:=R_j^2=\frac{W_j\ol{W_j}}5\in H^{\langle c\rangle}.
+\]
+Since $V_j^3=U_j$, \cref{cor:sixth} gives
+$H^{\langle c\rangle}=\Q(U_j)\subseteq\Q(V_j)\subseteq H^{\langle c\rangle}$. As
+before, $V_j^{\sigma^{2M}}=W_j^{\sigma^{2M}}\ol{W_j^{\sigma^{2M}}}/5>0$ and
+$(V_j^{\sigma^{2M}})^3=U_j^{-1}=V_j^{-3}$ by \eqref{eq:U-halfturn}, so positivity
+gives
+\begin{equation}\label{eq:V-halfturn}
+  V_j^{\sigma^{2M}}=V_j^{-1}.
+\end{equation}
+The stabilizer argument now gives
+$\Q(V_j+V_j^{-1})=H^{\langle c,\sigma^{2M}\rangle}$, and
+$Y_j^2=V_j+V_j^{-1}+2$. Finally $R_j$ and $Y_j$ are square roots of $V_j$ and
+$Y_j^2$, which gives the dichotomies.
+\end{proof}
+
+\subsection{Proof of the main theorem}
+
+\begin{proof}[Proof of \cref{thm:main}]
+Retain a $15$-system. Let $[A,B,C]$ be its member in the class $g^j$, with
+$\gcd(A,15)=1$, $15\mid B$, $5\mid C$, and put $\tau=(-B+\sqrt D)/(2A)$. Since
+$15\mid B$, the inverse form $[A,-B,C]$ belongs to the same $15$-system; its CM
+point is $-\ol\tau$ and it represents $g^{-j}$.
+
+Applying \eqref{eq:eta-inversion} to $z$ and $z/5$ gives
+\begin{equation}\label{eq:fricke}
+  \wf(W_5z)=\frac{\sqrt5}{\wf(z)} ,
+\end{equation}
+and since $\eta$ has real coefficients, $\wf(-\ol z)=\ol{\wf(z)}$. Combining
+these with \eqref{eq:level5},
+\begin{equation}\label{eq:R-quotient}
+  R_j=\frac{|\wf(\tau)|^2}{\sqrt5}
+  =\frac{\wf(\tau)}{\wf\bigl(W_5(-\ol\tau)\bigr)} .
+\end{equation}
+The point $W_5(-\ol\tau)$ is the CM point of $[C/5,B,5A]$, which represents
+$g^{2M-j}$. This form is again admissible for the $15$-system: as $D$ is
+fundamental, $5\mid D$ and $5\nmid A$, the identity $B^2-D=4AC$ gives $5\,\|\,C$,
+and as $3\nmid D$ and $3\mid B$ we get $3\nmid C$; so $\gcd(C/5,15)=1$, while the
+middle coefficient is unchanged.
+
+We now descend the quotient \eqref{eq:R-quotient}. By \cref{fact:EM}(c), all
+singular values above lie in the ray class field $L_{30}$ of $K$ modulo $30$,
+which contains $H$ and is abelian over $K$. Put
+$a=\wf(\tau)$ and $b=\wf(W_5(-\ol\tau))$. By \cref{fact:EM}(b), $a^2,b^2\in H$,
+attached to the classes $g^j$ and $g^{2M-j}$. Hence there is
+$\theta\in\Gal(L_{30}/K)$ restricting to $\sigma^{2M-2j}$ on $H$ with
+\[
+  \theta(a)=\epsilon_1b,\qquad \epsilon_1\in\{\pm1\}.
+\]
+For $\rho\in\Gal(L_{30}/H)$, $a^2\in H$ gives $\rho(a)=\epsilon(\rho)a$ with
+$\epsilon(\rho)\in\{\pm1\}$, and since $L_{30}/K$ is abelian,
+$\rho(b)=\epsilon_1\theta(\rho(a))=\epsilon(\rho)b$. Thus every element of
+$\Gal(L_{30}/H)$ fixes $a/b$, i.e.\ $R_j=a/b\in H$. As $R_j$ is a positive real
+number, $c(R_j)=R_j$, and so $R_j\in H^{\langle c\rangle}$. Together with
+$\Q(R_j^2)=H^{\langle c\rangle}$ from \cref{thm:square}, this proves
+\eqref{eq:main-field}.
+
+For the half-turn, $W_5\tau$ is the CM point of $[C/5,-B,5A]$, which is
+admissible and represents $g^{j+2M}$. If $\kappa\in\Gal(L_{30}/K)$ lifts
+$\sigma^{2M}$, then by \cref{fact:EM}(b) and \eqref{eq:fricke}
+$\kappa(a)^2=\wf(W_5\tau)^2=5/a^2$, hence $\kappa(a)=\epsilon_2\sqrt5/a$ with
+$\epsilon_2\in\{\pm1\}$. The class difference from $a^2$ to $b^2$ is
+$\sigma^{2(M-j)}$, an even power of $\sigma$, and the genus character has kernel
+$\langle\sigma^2\rangle$; hence every lift of $\sigma^{2M-2j}$, in particular
+$\theta$, fixes $\sqrt5$. Using commutativity of $\Gal(L_{30}/K)$,
+\[
+  \kappa(b)=\epsilon_1\theta(\kappa(a))=\epsilon_1\epsilon_2\frac{\sqrt5}{\theta(a)}
+  =\epsilon_2\frac{\sqrt5}{b}.
+\]
+Since $a/b=R_j\in H$, its image does not depend on the lift, and
+\[
+  R_j^{\sigma^{2M}}=\frac{\kappa(a)}{\kappa(b)}=\frac ba=R_j^{-1},
+\]
+which is \eqref{eq:main-halfturn}.
+
+Now $Y_j$ is fixed by $c$ and $\sigma^{2M}$. If a rotation $\sigma^s$ fixes
+$Y_j$, it sends $R_j$ to a root $R_j^{\pm1}$ of $X^2-Y_jX+1$; since $R_j^2$
+has trivial rotational stabilizer (\cref{thm:square}), the first case forces
+$s=0$ and the second, by \eqref{eq:main-halfturn}, $s=2M$. Reflections add
+only $c$. Hence $\Stab(Y_j)=\langle c,\sigma^{2M}\rangle$, proving
+\eqref{eq:main-trace}. The first two degrees in \eqref{eq:main-degrees} follow.
+Finally $\Q(\sqrt5)$ is fixed by $\langle c,\sigma^2\rangle\supseteq
+\langle c,\sigma^{2M}\rangle$, so the relative degree over $\Q(\sqrt5)$ is
+$h/4=M$.
+\end{proof}
+
+\begin{remark}[What the descent uses]\label{rem:descent}
+The final square root is not obtained by a positivity argument inside
+$H^{\langle c\rangle}$, which would be insufficient because that field need not
+be totally real. The essential extra input is the ray-class cancellation: the
+two Weber square roots in \eqref{eq:R-quotient} transform by the same
+quadratic sign under $\Gal(L_{30}/H)$ because $L_{30}/K$ is abelian. Their
+quotient therefore descends to $H$ before positivity is used to identify it
+with the distinguished mirror ratio.
+\end{remark}

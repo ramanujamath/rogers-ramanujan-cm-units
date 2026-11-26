@@ -1,0 +1,47 @@
+\section{\texorpdfstring{The level-5 class polynomial at $D=-155$}{The level-5 class polynomial at D=-155}}\label{app:d155}
+
+We record the exact calculation used in \cref{ex:155}. The reduced primitive
+forms of discriminant $-155$ are
+\[
+  [1,1,39],\quad[3,-1,13],\quad[3,1,13],\quad[5,5,9],
+\]
+and the Hilbert class polynomial is
+\begin{align*}
+  H_{-155}(J)={}&J^4+96905542950912000\,J^3-44477871096357453824000\,J^2\\
+  &+20396251654725321097216000000\,J+37425860028464856284790784000000 .
+\end{align*}
+Choose the principal $5$-system representative $[1,5,45]$, so that
+\[
+  \tau=\frac{-5+\sqrt{-155}}{2},\qquad Z=\wf(\tau)^6=\Bigl(\frac{\eta(\tau/5)}{\eta(\tau)}\Bigr)^6 .
+\]
+Then $\tau/5$ represents the ramified class $[5,5,9]$. The standard level-$5$
+Hauptmodul relation \cite[Table~5]{Maier} is
+\begin{equation}\label{eq:hauptmodul}
+  j(\tau/5)=\frac{(Z^2+250Z+3125)^3}{Z^5}.
+\end{equation}
+Substituting \eqref{eq:hauptmodul} into $H_{-155}$ and factoring over $\Q[Z]$
+gives a unique degree-$4$ factor
+\begin{equation}\label{eq:P155}
+  P_{155}(Z)=Z^4+2500Z^3-5250Z^2+312500Z+15625 .
+\end{equation}
+By \cref{fact:EM}(a) the four values $\wf^6$ along the $5$-system form the
+complete class orbit, so the principal value is a root of \eqref{eq:P155}. Over
+$\Q(\sqrt5)$,
+\[
+  P_{155}(Z)=\bigl(Z^2+(1250+560\sqrt5)Z+125\bigr)\bigl(Z^2+(1250-560\sqrt5)Z+125\bigr).
+\]
+To select the branch rigorously, put $\rho=\exp(-\pi\sqrt{155}/5)<4.01\cdot10^{-4}$.
+With $N=4$ the tail bound \eqref{eq:tail} is less than $1.04\cdot10^{-17}$; the
+first four factors, enclosed with this tail, give $-2503<Z<-2502$. Hence the
+first quadratic is selected, and
+\[
+  Z+\frac{125}{Z}=-\bigl(1250+560\sqrt5\bigr).
+\]
+For the norm-$5$ mirror, $R_0=|\wf(\tau)|^2/\sqrt5$ and $R_0^3=-Z/(5\sqrt5)$, so
+Ramanathan's quantity $\RC_{31}=5\sqrt5/R_0^3$ equals $-125/Z$. Consequently
+$\RC_{31}+125/\RC_{31}=1250+560\sqrt5$, and selecting the small positive root
+gives
+\[
+  \RC_{31}=625+280\sqrt5-50\sqrt{313+140\sqrt5},
+\]
+which is the value used in \cref{ex:155}.

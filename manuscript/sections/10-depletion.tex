@@ -1,0 +1,141 @@
+\section{Conductor-depleted Rogers--Ramanujan products}\label{sec:depletion}
+
+We now isolate the modular distribution mechanism expected for nonmaximal
+orders. This section is independent of the field-generation results above.
+Let $f\ge1$ with $(f,5)=1$, let $\mu$ be the M\"obius function, and put
+\[
+  f_0=\rad(f),\qquad f_1=f/f_0,\qquad \varepsilon_f=\mu(f_0)\chi_5(f_0).
+\]
+Define
+\begin{equation}\label{eq:Rsharp}
+  R_f^\sharp(\tau)=\prod_{d\mid f_0}r\Bigl(\frac fd\,\tau\Bigr)^{\mu(d)\chi_5(d)} .
+\end{equation}
+For $f=p^a$ this is simply
+$R_{p^a}^\sharp(\tau)=r(p^a\tau)\,/\,r(p^{a-1}\tau)^{\chi_5(p)}$. The Euler product
+\eqref{eq:rr-euler} makes the exact conductor-depletion property transparent.
+
+\begin{theorem}[Exact Euler-factor depletion]\label{thm:depletion}
+One has
+\begin{equation}\label{eq:depletion}
+  R_f^\sharp(\tau)=q^{\beta_f}\prod_{\substack{n\ge1\\(n,f_0)=1}}(1-q^{f_1n})^{\varepsilon_f\chi_5(n)},
+  \qquad
+  \beta_f=\frac{f_1}{5}\prod_{p\mid f_0}\bigl(p-\chi_5(p)\bigr).
+\end{equation}
+Thus every Euler factor belonging to a proper conductor layer is deleted.
+\end{theorem}
+
+\begin{proof}
+Insert \eqref{eq:rr-euler} for each factor in \eqref{eq:Rsharp}. A factor
+$1-q^m$ occurs in $r(f\tau/d)$ only if $(f/d)\mid m$; since $f/d$ is divisible
+by $f_1$, write $m=f_1n$. Then $f/d\mid m$ means $(f_0/d)\mid n$, and the exponent
+of $1-q^m$ is
+\[
+  \sum_{\substack{d\mid f_0\\ (f_0/d)\mid n}}\mu(d)\chi_5(d)\chi_5\Bigl(\frac{nd}{f_0}\Bigr)
+  =\chi_5(n)\chi_5(f_0)\sum_{\substack{d\mid f_0\\ (f_0/d)\mid n}}\mu(d),
+\]
+using $\chi_5(d)^2=1$. Writing $e=f_0/d$, the last sum is
+$\mu(f_0)\sum_{e\mid(n,f_0)}\mu(e)$, which is $\mu(f_0)$ if $(n,f_0)=1$ and $0$
+otherwise. So the exponent is $\varepsilon_f\chi_5(n)$ in the coprime case. The
+initial $q$-power is
+\[
+  \frac15\sum_{d\mid f_0}\mu(d)\chi_5(d)\frac fd
+  =\frac f5\prod_{p\mid f_0}\Bigl(1-\frac{\chi_5(p)}p\Bigr)
+  =\frac{f_1}5\prod_{p\mid f_0}\bigl(p-\chi_5(p)\bigr).\qedhere
+\]
+\end{proof}
+
+It is useful to record the corresponding primitive Siegel distribution. For
+$N\ge1$ and $1\le t<N$ define
+\[
+  E_t^{(N)}(\tau)=q^{\frac N2B_2(t/N)}\prod_{n\ge1}\bigl(1-q^{(n-1)N+t}\bigr)\bigl(1-q^{nN-t}\bigr).
+\]
+Then $E_t^{(5)}(\tau)=-g_{(t/5,0)}(5\tau)$ and $E_1^{(5)}/E_2^{(5)}=r$ by
+\eqref{eq:rr-siegel}.
+
+\begin{proposition}[Primitive level-$5f$ distribution]\label{prop:distribution}
+Assume $f$ is squarefree and prime to $5$. For $t=1,2$ put
+\[
+  P_{t,f}(\tau)=\prod_{\substack{0\le k<f\\(t+5k,f)=1}}E_{t+5k}^{(5f)}(\tau).
+\]
+Then
+\begin{equation}\label{eq:distribution}
+  \frac{P_{1,f}(\tau)}{P_{2,f}(\tau)}=\prod_{d\mid f}r(d\tau)^{\mu(d)\chi_5(d)},
+  \qquad\text{and consequently}\qquad
+  R_f^\sharp(\tau)=\Bigl(\frac{P_{1,f}(\tau)}{P_{2,f}(\tau)}\Bigr)^{\mu(f)\chi_5(f)}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+The non-monomial factors of $P_{t,f}$ collect exactly the Euler factors $1-q^n$
+with $n\equiv\pm t\pmod5$ and $(n,f)=1$. It remains to compare the initial
+$q$-powers. Write $\langle a\rangle_5\in\{1,2\}$ for the representative of the
+pair $\{\pm a\}\bmod5$. By inclusion--exclusion over the condition
+$(t+5k,f)=1$ and the distribution relation
+$\sum_{j=0}^{m-1}B_2\bigl(\frac{x+j}m\bigr)=\frac1mB_2(x)$, the difference between
+the exponents of $P_{1,f}$ and $P_{2,f}$ is
+\[
+  \frac52\sum_{d\mid f}\mu(d)\,d\,\Bigl(B_2\bigl(\langle d^{-1}\rangle_5/5\bigr)-B_2\bigl(\langle 2d^{-1}\rangle_5/5\bigr)\Bigr),
+\]
+where the representatives may be taken modulo sign because $B_2(x)=B_2(1-x)$.
+The bracket equals $2\chi_5(d)/25$, so the exponent is
+\[
+  \frac15\sum_{d\mid f}\mu(d)\,d\,\chi_5(d)=\frac15\prod_{p\mid f}\bigl(1-p\chi_5(p)\bigr).
+\]
+Hence $P_{1,f}/P_{2,f}=q^{A_f/5}\prod_{(n,f)=1}(1-q^n)^{\chi_5(n)}$ with
+$A_f=\prod_{p\mid f}(1-p\chi_5(p))$, and inclusion--exclusion in the Euler
+product \eqref{eq:rr-euler} gives the first identity. For squarefree $f$ the
+change of variables $d\mapsto f/d$ in \eqref{eq:Rsharp}, together with
+$\mu(f/d)=\mu(f)\mu(d)$ and $\chi_5(f/d)=\chi_5(f)\chi_5(d)$, gives the second.
+\end{proof}
+
+\subsection{The arithmetic norm system}
+The higher-conductor class-field problem naturally involves intermediate
+fields rather than the full ray class field. Let $\mathfrak F$ be an integral
+ideal of $K$, let $K_{\mathfrak F}/K$ be the ray class field, let $L_0$ be an
+intermediate field, and put $H_0=\Gal(K_{\mathfrak F}/L_0)$, viewed as a subgroup
+of $\Cl(\mathfrak F)$. Fix $\delta\in\Cl(\mathfrak F)$ of order $2$ (the local
+class at the chosen prime above $5$) and $C_0\in\Cl(\mathfrak F)$, and assume
+$\delta\notin H_0$. For a ray class $C$ with image $\bar C$ in $\Gal(L_0/K)$ define
+\begin{equation}\label{eq:normed}
+  U(\bar C)=\Nm_{K_{\mathfrak F}/L_0}\Bigl(\frac{g_{\mathfrak F}(C_0C)}{g_{\mathfrak F}(C_0C\delta)}\Bigr).
+\end{equation}
+
+\begin{proposition}[Kronecker transform after norming]\label{prop:norming}
+Let $\psi$ be a character of $\Gal(L_0/K)$ and $\chi$ its inflation to
+$\Cl(\mathfrak F)$. Then, with $S_{\mathfrak F}(\chi)=\sum_C\chi(C)\log|g_{\mathfrak F}(C)|$,
+\begin{equation}\label{eq:norming}
+  \sum_{\bar C}\psi(\bar C)\log|U(\bar C)|=\chi(C_0)^{-1}\bigl(1-\chi(\delta)^{-1}\bigr)S_{\mathfrak F}(\chi).
+\end{equation}
+Thus the second Kronecker limit formula diagonalizes the normed local-minus
+system in every such intermediate field.
+\end{proposition}
+
+\begin{proof}
+Let $\lambda(C)=\log|g_{\mathfrak F}(C)|$ and choose one representative $C$ of each
+coset of $H_0$. By \cref{fact:SR-Artin}, expanding the norm gives
+$\log|U(\bar C)|=\sum_{k\in H_0}\bigl(\lambda(C_0Ck)-\lambda(C_0C\delta k)\bigr)$.
+Because $\chi$ is trivial on $H_0$, summing over cosets yields
+$\sum_{a\in\Cl(\mathfrak F)}\chi(a)\bigl(\lambda(C_0a)-\lambda(C_0a\delta)\bigr)$. Put
+$b=C_0a$ in the first sum and $b=C_0a\delta$ in the second; the result is
+$\chi(C_0)^{-1}(1-\chi(\delta)^{-1})\sum_b\chi(b)\lambda(b)$.
+\end{proof}
+
+Koo--Shin--Yoon showed that relative norms of Siegel--Ramachandra invariants
+produce ring-class eta quotients \cite{KooShinYoon}. The modular identities
+above suggest the following Rogers--Ramanujan analogue.
+
+\begin{conjecture}[Ring-order norm-distribution bridge]\label{conj:bridge}
+Let $\mathcal O_f$ be an imaginary quadratic order of conductor $f$ with
+$(f,5)=1$ satisfying Morton's split-$5$ hypotheses, and let
+$L_f=K_\m\Omega_f$ be the compositum of the one-sided ray class field and the
+ring class field $\Omega_f$ of $\mathcal O_f$. After choosing the modulus
+$\mathfrak F$ and the class $C_0$ compatibly with the CM lattice, the primitive
+normed local-minus quotient \eqref{eq:normed} is, up to a root of unity and an
+explicit fixed power, the Galois orbit of $R_f^\sharp$ evaluated at the CM point
+of $\mathcal O_f$.
+\end{conjecture}
+
+\Cref{thm:depletion}, \cref{prop:distribution} and \cref{prop:norming} prove
+the modular-distribution and Kronecker-transform halves of this statement.
+What remains is the precise norm/CM identification, which we keep separate
+from the theorems of this paper.

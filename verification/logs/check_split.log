@@ -1,0 +1,44 @@
+
+== Siegel-function realisation (57) and constants
+  [ok]   B2(1/5) - B2(2/5) = 2/25
+  [ok]   (5/2)(B2(1/5) - B2(2/5)) = 1/5
+  [ok]   r(tau) = g_(1/5,0)(5 tau)/g_(2/5,0)(5 tau) at three test points
+  [ok]   Gauss sum (65): sum (a/5) e^{2 pi i a/5} = sqrt5
+
+== Theorem 10.1 at C = 1 for all split odd fundamental -400 < D < -4
+  [ok]   log|r(w/5)| = -(sqrt(5|D|)/8pi) sum chi5(alpha mod m)/N(alpha): 72 cases, max dev 1.8e-15
+
+== Explicit examples D = -31, -59, -79
+  [ok]   D=-31: v = 13 is odd with v^2 = D (mod 25)
+  [ok]   D=-31: eta = r((13+sqrt D)/10) is a root of P_31
+  [ok]   D=-31: Q_31(eta - 1/eta) = 0
+  [ok]   D=-31: P * conj(P) = [1, -1, 5, -4, 8, -2, 19, 2, 8, 4, 5, 1, 1] has integer coefficients
+  [ok]   D=-31: P * conj(P) (degree 12) irreducible over Q (factor patterns mod [7, 11, 13])
+  [ok]   D=-31: X^6 P(-1/X) = (-1)^3 P(X)
+  [ok]   D=-31: P(X) = X^3 Q(X - 1/X) exactly
+  [ok]   D=-31: {|log|eta^sigma(C)||} over all C equals the twisted ray-zeta prediction (Theorem 10.1, all modes)
+  [ok]   D=-31: no conjugate has modulus 1 (nonvanishing of x)
+  [ok]   D=-31: exactly one choice of a lift of Cl(K) makes N - 1/N an integer of K
+  [ok]   (76): M_3 = 2 log|N| = -(1/3) arcosh(56 + 25 sqrt5) = -1.803582672465
+  [ok]   (77): L_m(1, chi_3) = 2pi/(3 sqrt155) arcosh(56+25 sqrt5) = 0.910227753945, the D = -155 class-character value
+  [ok]   D=-59: v = 21 is odd with v^2 = D (mod 25)
+  [ok]   D=-59: eta = r((21+sqrt D)/10) is a root of P_59
+  [ok]   D=-59: Q_59(eta - 1/eta) = 0
+  [ok]   D=-59: P * conj(P) = [1, -4, 5, -2, 14, -2, -24, 2, 14, 2, 5, 4, 1] has integer coefficients
+  [ok]   D=-59: P * conj(P) (degree 12) irreducible over Q (factor patterns mod [3, 11, 13])
+  [ok]   D=-59: X^6 P(-1/X) = (-1)^3 P(X)
+  [ok]   D=-59: P(X) = X^3 Q(X - 1/X) exactly
+  [ok]   D=-59: {|log|eta^sigma(C)||} over all C equals the twisted ray-zeta prediction (Theorem 10.1, all modes)
+  [ok]   D=-59: no conjugate has modulus 1 (nonvanishing of x)
+  [ok]   D=-79: v = 11 is odd with v^2 = D (mod 25)
+  [ok]   D=-79: eta = r((11+sqrt D)/10) is a root of P_79 (with omega replaced by conj(omega))
+  [ok]   D=-79: the draft's factor (80) (omega = (1+s)/2) has root conj(eta), not eta -- corrected in the rewrite
+  [ok]   D=-79: Q_79(eta - 1/eta) = 0
+  [ok]   D=-79: P * conj(P) = [1, 0, 9, -12, 18, -9, 117, -33, 99, -207, 353, 207, 99, 33, 117, 9, 18, 12, 9, 0, 1] has integer coefficients
+  [ok]   D=-79: P * conj(P) (degree 20) irreducible over Q (factor patterns mod [7, 11])
+  [ok]   D=-79: X^10 P(-1/X) = (-1)^5 P(X)
+  [ok]   D=-79: P(X) = X^5 Q(X - 1/X) exactly
+  [ok]   D=-79: {|log|eta^sigma(C)||} over all C equals the twisted ray-zeta prediction (Theorem 10.1, all modes)
+  [ok]   D=-79: no conjugate has modulus 1 (nonvanishing of x)
+
+-- check_split: 36 passed, 0 failed

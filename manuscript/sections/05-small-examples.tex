@@ -1,0 +1,143 @@
+\section{The cyclic cases of class number 4 and 8}\label{sec:small-examples}
+
+\subsection{Class number 4}\label{sec:C4}
+Suppose $\Cl(K)=\langle g\rangle\simeq C_4$, so $M=1$ and $\p=g^2$. There is only
+one odd mode, $\Lambda_1$ (with $\chi_1(g)=i$), and \cref{thm:cosine} reduces to
+$d_0=\Lambda_1$. \Cref{prop:ramanathan} becomes
+\[
+  \RC_n=5\sqrt5\,e^{-3\Lambda_1},\qquad\text{hence}\qquad
+  L_K(1,\chi_1)=\frac{2\pi}{\sqrt{|D|}}\Lambda_1=-\frac{2\pi}{3\sqrt{|D|}}\log\frac{\RC_n}{5\sqrt5}.
+\]
+
+\begin{example}[$D=-155$]\label{ex:155}
+Here $D=-5\cdot31$ and $\Cl(K)=\langle[3,1,13]\rangle\simeq C_4$ with
+$\p=[5,5,9]$. The exact level-$5$ class-polynomial calculation of
+\cref{app:d155} gives
+\begin{equation}\label{eq:155-C}
+  \RC_{31}+\frac{125}{\RC_{31}}=1250+560\sqrt5,\qquad
+  \RC_{31}=625+280\sqrt5-50\sqrt{313+140\sqrt5},
+\end{equation}
+the small positive root being selected. By \eqref{eq:S-from-C},
+\begin{equation}\label{eq:155-S}
+  S\bigl(e^{-\pi/\sqrt{155}}\bigr)
+  =\Bigl(\frac{11-\RC_{31}+\sqrt{(11-\RC_{31})^2+4}}{2}\Bigr)^{1/5}
+  =1.6165854787613400786\ldots .
+\end{equation}
+With $u=e^{3\Lambda_1}=5\sqrt5/\RC_{31}$ we get
+$u+u^{-1}=(125+\RC_{31}^2)/(5\sqrt5\,\RC_{31})=112+50\sqrt5$, that is,
+\[
+  \cosh(3\Lambda_1)=56+25\sqrt5,\qquad u^4-224u^3+46u^2-224u+1=0,
+\]
+the quartic following from $t^2-224t+44=0$ for $t=112+50\sqrt5$. Therefore
+\[
+  L_{\Q(\sqrt{-155})}(1,\chi_1)=\frac{2\pi}{3\sqrt{155}}\arcosh\bigl(56+25\sqrt5\bigr)
+  =0.910227753945039\ldots .
+\]
+\end{example}
+
+\begin{remark}\label{rem:155-Y}
+For $M=1$, \cref{thm:main} predicts $Y_0=R_0+R_0^{-1}\in\Q(\sqrt5)$. Indeed
+$R_0^3=u$ and $Y_0^3-3Y_0=u+u^{-1}=112+50\sqrt5$, whose real root in
+$\Q(\sqrt5)$ is $Y_0=4+\sqrt5$; thus $R_0$ is a root of
+$X^4-8X^3+13X^2-8X+1$.
+\end{remark}
+
+\subsection{\texorpdfstring{Class number 8: $D=-95$}{Class number 8: D=-95}}\label{sec:95}
+Let $D=-95$. Then $\Cl(K)=\langle g\rangle\simeq C_8$ with $g=[2,1,12]$, and
+\[
+  g^3=[3,-1,8],\qquad g^4=\p=[5,5,6].
+\]
+(The inverse class $g^{-3}=[3,1,8]$ has the same value of $F$ and may be used
+interchangeably below.) There are two odd modes, $\Lambda_1$ and $\Lambda_3$. Put
+\[
+  u=\Bigl(\frac{F(g^4)}{F(1)}\Bigr)^3,\qquad \varrho=\frac{F(g^3)}{F(g)} .
+\]
+Then $d_0=\tfrac13\log u$ and $d_1=\log\varrho$, and \cref{thm:cosine} gives
+\[
+  \Lambda_1+\Lambda_3=\tfrac23\log u,\qquad \Lambda_1-\Lambda_3=2\sqrt2\log\varrho,
+\]
+so that $\Lambda_1=\tfrac13\log u+\sqrt2\log\varrho$ and
+$\Lambda_3=\tfrac13\log u-\sqrt2\log\varrho$.
+
+The norm-$5$ quantity satisfies
+\[
+  u+u^{-1}=\mathsf A_{19}:=\frac{21+10\sqrt5+5\sqrt{31+14\sqrt5}}{2},
+\]
+and $41<u<42$ (a four-term product bound already suffices), so
+\[
+  u=\frac{\mathsf A_{19}+\sqrt{\mathsf A_{19}^2-4}}{2},\qquad
+  \RC_{19}=\frac{5\sqrt5}{u}=\frac{5\sqrt5}{2}\Bigl(\mathsf A_{19}-\sqrt{\mathsf A_{19}^2-4}\Bigr).
+\]
+Therefore, by \eqref{eq:S-from-C},
+\begin{equation}\label{eq:95-S}
+  S\bigl(e^{-\pi/\sqrt{95}}\bigr)=\Bigl(\frac{11-\RC_{19}+\sqrt{(11-\RC_{19})^2+4}}{2}\Bigr)^{1/5}
+  =1.610140342476231462\ldots .
+\end{equation}
+The second eta ratio admits the exact evaluation (proved in \cref{sec:95-proof})
+\[
+  \varrho+\varrho^{-1}=\mathsf B_{19}:=\frac{\sqrt5+\sqrt{2\sqrt5-1}}{2},
+\]
+and $\varrho>1$. Since $\mathsf B_{19}$ is a root of $B^4-2B^2-5B+1$, the substitution
+$B=\varrho+\varrho^{-1}$ gives the reciprocal octic
+\[
+  \varrho^8+2\varrho^6-5\varrho^5+3\varrho^4-5\varrho^3+2\varrho^2+1=0 .
+\]
+We may therefore write both values without auxiliary logarithms:
+\begin{align}
+  L_K(1,\chi_1)&=\frac{2\pi}{\sqrt{95}}\Bigl(\frac13\arcosh\frac{\mathsf A_{19}}2+\sqrt2\arcosh\frac{\mathsf B_{19}}2\Bigr)
+  =1.002863649022912222\ldots,\label{eq:95-L1}\\
+  L_K(1,\chi_3)&=\frac{2\pi}{\sqrt{95}}\Bigl(\frac13\arcosh\frac{\mathsf A_{19}}2-\sqrt2\arcosh\frac{\mathsf B_{19}}2\Bigr)
+  =0.597148062169489849\ldots.\label{eq:95-L3}
+\end{align}
+
+\subsection{Companion ordinary Rogers--Ramanujan values}\label{sec:companion}
+The exact alternating evaluations also give ordinary Rogers--Ramanujan values
+at the same arguments without another class-polynomial computation. Let
+\[
+  \mathcal M(X,Y)=X^6Y^5-X^5Y^6+X^5Y-5X^4Y^2+10X^3Y^3-5X^2Y^4+XY^5+X-Y.
+\]
+For $0<q<1$ put $x=R(q)$, $y=S(q)$ and $z=R(q^2)$. Ramanujan's degree-$2$
+modular equation and the mixed equation of \cite[Thms.~5.2 and 5.7]{BCHKSS} read
+\[
+  xz^2=\frac{z-x^2}{z+x^2},\qquad xyz^2=\frac{xy-z}{y-x}.
+\]
+Eliminating $z$ (the resultant in $z$ is divisible by $\mathcal M(x,y)$) gives
+\begin{equation}\label{eq:companion}
+  \mathcal M\bigl(R(q),S(q)\bigr)=0 .
+\end{equation}
+Thus the radical values \eqref{eq:155-S} and \eqref{eq:95-S} give exact
+algebraic characterizations of the ordinary continued fraction at the same
+arguments. In particular $\mathcal M\bigl(R(e^{-\pi/\sqrt{n}}),S(e^{-\pi/\sqrt{n}})\bigr)=0$
+for $n=95,155$, where
+\[
+  R\bigl(e^{-\pi/\sqrt{95}}\bigr)=0.618033988718136289\ldots,\qquad
+  R\bigl(e^{-\pi/\sqrt{155}}\bigr)=0.618033988749859251\ldots .
+\]
+The point of
+\eqref{eq:companion} is that an exact alternating singular value obtained by the
+cyclic Kronecker method automatically comes with an ordinary companion.
+
+\subsection{Eta-duplication proof of the second ratio}\label{sec:95-proof}
+Keep $D=-95$ and the representatives $[1,1,24]=1$, $[2,1,12]=g$,
+$[3,1,8]=g^{-3}$ and $[5,5,6]=g^4$. The eta duplication formula and
+\eqref{eq:eta-inversion} give
+\[
+  \frac{G_{95}}{G_{19/5}}=\frac{F([5,5,6])\,F([2,1,12])}{F([1,1,24])\,F([3,1,8])},
+  \qquad\text{hence}\qquad
+  \varrho^3=\frac{u}{(G_{95}/G_{19/5})^3}.
+\]
+Naika \cite[Thm.~3.1]{Naika} evaluates $G_{95}$ and $G_{19/5}$ using a degree-$19$
+modular equation. In particular, with $\alpha$ and $\beta$ the singular moduli
+for which $G_{19/5}=\{4\alpha(1-\alpha)\}^{-1/24}$ and
+$G_{95}=\{4\beta(1-\beta)\}^{-1/24}$, the auxiliary quantity
+\[
+  v=\{16\alpha\beta(1-\alpha)(1-\beta)\}^{1/24}=\frac1{G_{95}G_{19/5}}
+\]
+satisfies $4v^4+4\sqrt2\,v^3+4v^2+\sqrt2\,v-1=0$, with the relevant positive root
+\[
+  v=\frac{-1+\sqrt{2\sqrt5-1}}{2\sqrt2}.
+\]
+Substituting into Naika's class-invariant relation, together with the
+eta-duplication identity above, yields $\varrho+\varrho^{-1}=\mathsf B_{19}$. Thus the
+reciprocal octic follows algebraically and does not rely on numerical
+recognition.

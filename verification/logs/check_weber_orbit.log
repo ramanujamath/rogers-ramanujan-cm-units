@@ -1,0 +1,92 @@
+
+== Fricke identity (30) and real-coefficient symmetry
+  [ok]   w5(-5/z) = sqrt5 / w5(z) at five random points
+  [ok]   w5(-conj z) = conj w5(z)
+
+== D = -155
+  [ok]   a 5-system exists (one admissible form for each of the 4 classes)
+  [ok]   tau_j/5 represents g^{j+2M}
+  [ok]   Theorem 4.3 / (10): F(g^{2M-j})/F(g^j) = |w5(tau_j)|^2/sqrt5 for every j mod h
+  [ok]   a 15-system exists (gcd(A,15)=1, 15|B, 5|C)
+  [ok]   inverse form [A,-B,C] gives g^-j; [C/5,B,5A] gives g^{2M-j}; [C/5,-B,5A] gives g^{j+2M}
+  [ok]   the Fricke-image forms are again admissible (gcd(C/5,15)=1, 5||C, 3 does not divide C)
+  [ok]   (31): R_j = w5(tau)/w5(W5(-tau)) exactly (positive real) for 0 <= j < M
+  [ok]   j=0: half-turn conjugates U_(j,2M) = R_j^-6 and V_(j,2M) = R_j^-2 ((21),(29))
+  [ok]   j=0: prod (X - U_(j,i)) and prod (X - V_(j,i)) have rational coefficients (5-power denominators)
+  [ok]   j=0: the 4 conjugates V_(j,i) are distinct, so [Q(R_j^2):Q] = h (Theorem 4.7, (22))
+  [ok]   j=0: a sign choice of sqrt(V_(j,i)) gives an integral polynomial for R_j: [1, -8, 13, -8, 1]
+  [ok]   j=0: R_j is a root
+  [ok]   j=0: the polynomial is (anti)reciprocal, so R_j^-1 is a conjugate ((7))
+  [ok]   j=0: irreducible (mod 3); [Q(R_j):Q] = h = 4 ((9))
+  [ok]   j=0: Y_j = R_j + 1/R_j has the 2 conjugates and integral minimal polynomial [11, -8, 1]
+  [ok]   j=0: that polynomial is irreducible: [Q(Y_j):Q] = h/2
+  [ok]   j=0: Y_j has degree h/4 = 1 over Q(sqrt5) (factor with coefficients in Z[(1+sqrt5)/2])
+
+== D = -95
+  [ok]   a 5-system exists (one admissible form for each of the 8 classes)
+  [ok]   tau_j/5 represents g^{j+2M}
+  [ok]   Theorem 4.3 / (10): F(g^{2M-j})/F(g^j) = |w5(tau_j)|^2/sqrt5 for every j mod h
+  [ok]   a 15-system exists (gcd(A,15)=1, 15|B, 5|C)
+  [ok]   inverse form [A,-B,C] gives g^-j; [C/5,B,5A] gives g^{2M-j}; [C/5,-B,5A] gives g^{j+2M}
+  [ok]   the Fricke-image forms are again admissible (gcd(C/5,15)=1, 5||C, 3 does not divide C)
+  [ok]   (31): R_j = w5(tau)/w5(W5(-tau)) exactly (positive real) for 0 <= j < M
+  [ok]   j=0: half-turn conjugates U_(j,2M) = R_j^-6 and V_(j,2M) = R_j^-2 ((21),(29))
+  [ok]   j=0: prod (X - U_(j,i)) and prod (X - V_(j,i)) have rational coefficients (5-power denominators)
+  [ok]   j=0: the 8 conjugates V_(j,i) are distinct, so [Q(R_j^2):Q] = h (Theorem 4.7, (22))
+  [ok]   j=1: half-turn conjugates U_(j,2M) = R_j^-6 and V_(j,2M) = R_j^-2 ((21),(29))
+  [ok]   j=1: prod (X - U_(j,i)) and prod (X - V_(j,i)) have rational coefficients (5-power denominators)
+  [ok]   j=1: the 8 conjugates V_(j,i) are distinct, so [Q(R_j^2):Q] = h (Theorem 4.7, (22))
+  [ok]   j=0: a sign choice of sqrt(V_(j,i)) gives an integral polynomial for R_j: [1, -3, 1, -8, -1, -8, 1, -3, 1]
+  [ok]   j=0: R_j is a root
+  [ok]   j=0: the polynomial is (anti)reciprocal, so R_j^-1 is a conjugate ((7))
+  [ok]   j=0: irreducible (mod 3); [Q(R_j):Q] = h = 8 ((9))
+  [ok]   j=0: Y_j = R_j + 1/R_j has the 4 conjugates and integral minimal polynomial [-1, 1, -3, -3, 1]
+  [ok]   j=0: that polynomial is irreducible: [Q(Y_j):Q] = h/2
+  [ok]   j=0: Y_j has degree h/4 = 2 over Q(sqrt5) (factor with coefficients in Z[(1+sqrt5)/2])
+  [ok]   j=1: a sign choice of sqrt(V_(j,i)) gives an integral polynomial for R_j: [1, 0, 2, -5, 3, -5, 2, 0, 1]
+  [ok]   j=1: R_j is a root
+  [ok]   j=1: the polynomial is (anti)reciprocal, so R_j^-1 is a conjugate ((7))
+  [ok]   j=1: irreducible (mod 3); [Q(R_j):Q] = h = 8 ((9))
+  [ok]   j=1: Y_j = R_j + 1/R_j has the 4 conjugates and integral minimal polynomial [1, -5, -2, 0, 1]
+  [ok]   j=1: that polynomial is irreducible: [Q(Y_j):Q] = h/2
+  [ok]   j=1: Y_j has degree h/4 = 2 over Q(sqrt5) (factor with coefficients in Z[(1+sqrt5)/2])
+
+== D = -895
+  [ok]   a 5-system exists (one admissible form for each of the 16 classes)
+  [ok]   tau_j/5 represents g^{j+2M}
+  [ok]   Theorem 4.3 / (10): F(g^{2M-j})/F(g^j) = |w5(tau_j)|^2/sqrt5 for every j mod h
+  [ok]   a 15-system exists (gcd(A,15)=1, 15|B, 5|C)
+  [ok]   inverse form [A,-B,C] gives g^-j; [C/5,B,5A] gives g^{2M-j}; [C/5,-B,5A] gives g^{j+2M}
+  [ok]   the Fricke-image forms are again admissible (gcd(C/5,15)=1, 5||C, 3 does not divide C)
+  [ok]   (31): R_j = w5(tau)/w5(W5(-tau)) exactly (positive real) for 0 <= j < M
+  [ok]   j=0: half-turn conjugates U_(j,2M) = R_j^-6 and V_(j,2M) = R_j^-2 ((21),(29))
+  [ok]   j=0: prod (X - U_(j,i)) and prod (X - V_(j,i)) have rational coefficients (5-power denominators)
+  [ok]   j=0: the 16 conjugates V_(j,i) are distinct, so [Q(R_j^2):Q] = h (Theorem 4.7, (22))
+  [ok]   j=1: half-turn conjugates U_(j,2M) = R_j^-6 and V_(j,2M) = R_j^-2 ((21),(29))
+  [ok]   j=1: prod (X - U_(j,i)) and prod (X - V_(j,i)) have rational coefficients (5-power denominators)
+  [ok]   j=1: the 16 conjugates V_(j,i) are distinct, so [Q(R_j^2):Q] = h (Theorem 4.7, (22))
+  [ok]   j=2: half-turn conjugates U_(j,2M) = R_j^-6 and V_(j,2M) = R_j^-2 ((21),(29))
+  [ok]   j=2: prod (X - U_(j,i)) and prod (X - V_(j,i)) have rational coefficients (5-power denominators)
+  [ok]   j=2: the 16 conjugates V_(j,i) are distinct, so [Q(R_j^2):Q] = h (Theorem 4.7, (22))
+  [ok]   j=3: half-turn conjugates U_(j,2M) = R_j^-6 and V_(j,2M) = R_j^-2 ((21),(29))
+  [ok]   j=3: prod (X - U_(j,i)) and prod (X - V_(j,i)) have rational coefficients (5-power denominators)
+  [ok]   j=3: the 16 conjugates V_(j,i) are distinct, so [Q(R_j^2):Q] = h (Theorem 4.7, (22))
+
+== D = -3295
+  [ok]   a 5-system exists (one admissible form for each of the 32 classes)
+  [ok]   tau_j/5 represents g^{j+2M}
+  [ok]   Theorem 4.3 / (10): F(g^{2M-j})/F(g^j) = |w5(tau_j)|^2/sqrt5 for every j mod h
+  [ok]   a 15-system exists (gcd(A,15)=1, 15|B, 5|C)
+  [ok]   inverse form [A,-B,C] gives g^-j; [C/5,B,5A] gives g^{2M-j}; [C/5,-B,5A] gives g^{j+2M}
+  [ok]   the Fricke-image forms are again admissible (gcd(C/5,15)=1, 5||C, 3 does not divide C)
+  [ok]   (31): R_j = w5(tau)/w5(W5(-tau)) exactly (positive real) for 0 <= j < M
+  [ok]   j=0: half-turn conjugates U_(j,2M) = R_j^-6 and V_(j,2M) = R_j^-2 ((21),(29))
+  [ok]   j=1: half-turn conjugates U_(j,2M) = R_j^-6 and V_(j,2M) = R_j^-2 ((21),(29))
+  [ok]   j=2: half-turn conjugates U_(j,2M) = R_j^-6 and V_(j,2M) = R_j^-2 ((21),(29))
+  [ok]   j=3: half-turn conjugates U_(j,2M) = R_j^-6 and V_(j,2M) = R_j^-2 ((21),(29))
+  [ok]   j=4: half-turn conjugates U_(j,2M) = R_j^-6 and V_(j,2M) = R_j^-2 ((21),(29))
+  [ok]   j=5: half-turn conjugates U_(j,2M) = R_j^-6 and V_(j,2M) = R_j^-2 ((21),(29))
+  [ok]   j=6: half-turn conjugates U_(j,2M) = R_j^-6 and V_(j,2M) = R_j^-2 ((21),(29))
+  [ok]   j=7: half-turn conjugates U_(j,2M) = R_j^-6 and V_(j,2M) = R_j^-2 ((21),(29))
+
+-- check_weber_orbit: 80 passed, 0 failed

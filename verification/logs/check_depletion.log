@@ -1,0 +1,16 @@
+
+== Theorem 12.1 (exact Euler-factor depletion)
+  [ok]   (84)-(85) hold exactly (q-power and all exponents up to q^3000) for all 96 f <= 120 with (f,5)=1
+  [ok]   (83): R#_{p^a} = r(p^a tau) / r(p^{a-1} tau)^{chi5(p)}
+
+== Siegel distribution and Proposition 12.2
+  [ok]   E_1^(5) / E_2^(5) = r(tau)
+  [ok]   B2(<d^-1>/5) - B2(<2d^-1>/5) = 2 chi5(d)/25 for d = 1,2,3,4 (mod 5)
+  [ok]   (86): P_1f/P_2f = prod_{d|f} r(d tau)^{mu(d) chi5(d)} for all 62 squarefree f <= 120
+  [ok]   Bernoulli exponent of P_1f/P_2f equals A_f/5 = prod (1 - p chi5(p))/5
+  [ok]   (87): R#_f = (P_1f/P_2f)^{mu(f) chi5(f)} for squarefree f
+
+== Proposition 12.3 (Kronecker transform after norming)
+  [ok]   (89) holds for random lambda on cyclic groups with random H0 (delta not in H0)
+
+-- check_depletion: 8 passed, 0 failed

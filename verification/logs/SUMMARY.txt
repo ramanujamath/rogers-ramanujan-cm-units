@@ -1,0 +1,8 @@
+-- check_cosine_transform: 68 passed, 0 failed   [1.2s]
+-- check_weber_orbit: 80 passed, 0 failed   [1.4s]
+-- check_examples_155_95: 51 passed, 0 failed   [0.1s]
+-- check_d895: 79 passed, 0 failed   [0.3s]
+-- check_c32_c64: 27 passed, 0 failed   [0.4s]
+-- check_split: 36 passed, 0 failed   [0.2s]
+-- check_depletion: 8 passed, 0 failed   [2.5s]
+ALL PASSED

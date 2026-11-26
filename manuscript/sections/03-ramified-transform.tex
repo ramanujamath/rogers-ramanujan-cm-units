@@ -1,0 +1,136 @@
+\section{The class-group transform and the cyclic cosine transform}\label{sec:ramified-transform}
+
+\subsection{Full Fourier extraction}
+By \cref{fact:KLF}, the vector $(\log F(A))_{A\in\Cl(K)}$ has the numbers
+$-\Lambda_\chi$ as its nontrivial Fourier coefficients. Inverting gives every
+ratio of Kronecker invariants.
+
+\begin{proposition}[Full Fourier extraction]\label{prop:extraction}
+For every class $C\in\Cl(K)$,
+\[
+  \log\frac{F(1)}{F(C)}=-\frac1{h(D)}\sum_{\chi\neq1}\bigl(1-\chi(C)\bigr)\Lambda_\chi .
+\]
+If $C$ has order $2$, then
+\[
+  \log\frac{F(1)}{F(C)}=-\frac{2}{h(D)}\sum_{\chi(C)=-1}\Lambda_\chi .
+\]
+\end{proposition}
+
+\begin{proof}
+By orthogonality,
+$\delta_{A,1}-\delta_{A,C}=h(D)^{-1}\sum_\chi(1-\chi(C))\chi(A)$. Multiply by
+$\log F(A)$ and sum over $A$. The principal character drops out, and
+\eqref{eq:KLF} gives the first formula. If $C$ has order $2$ then
+$\chi(C)=\pm1$ for every $\chi$, which gives the second.
+\end{proof}
+
+\subsection{The cyclic cosine transform}
+For the rest of this section assume
+\[
+  \Cl(K)=\langle g\rangle\simeq C_{4M},\qquad M\ge1,
+\]
+and put $f_j=\log F(g^j)$ for $j\in\Z/4M\Z$. Since $F(A)=F(A^{-1})$ we have
+$f_j=f_{-j}$. For $k\in\Z$ let $\chi_k$ be the character with
+$\chi_k(g)=e^{2\pi ik/(4M)}$, and write $\Lambda_k=\Lambda_{\chi_k}$ for
+$k\not\equiv0\pmod{4M}$. Pairing $A$ with $A^{-1}$ in \eqref{eq:KLF} shows that
+$\Lambda_{\ol\chi}=\Lambda_\chi\in\mathbb R$; in particular
+\begin{equation}\label{eq:Lambda-symmetry}
+  \Lambda_{4M-k}=\Lambda_k\in\mathbb R .
+\end{equation}
+Define the \emph{mirror differences}
+\[
+  d_j=f_{2M-j}-f_j,\qquad 0\le j<M .
+\]
+
+\begin{lemma}[Odd cosine orthogonality]\label{lem:orthogonality}
+For odd integers $k,\ell$ with $1\le k,\ell<2M$,
+\[
+  1+2\sum_{j=1}^{M-1}\cos\frac{k\pi j}{2M}\cos\frac{\ell\pi j}{2M}=M\,\delta_{k,\ell}.
+\]
+In particular the $M\times M$ matrix
+$\bigl(\cos(k\pi j/2M)\bigr)_{0\le j<M,\ k\text{ odd},\,1\le k<2M}$ is invertible.
+\end{lemma}
+
+\begin{proof}
+Put $c_k(j)=\cos(k\pi j/2M)$. Since $k$ is odd, $c_k(2M-j)=-c_k(j)$ and
+$c_k(M)=0$, so the left side equals $\sum_{j=0}^{2M-1}c_k(j)c_\ell(j)$. Writing
+$2c_k(j)c_\ell(j)=c_{k-\ell}(j)+c_{k+\ell}(j)$, it suffices to note that for an
+even integer $m$ the geometric sum $\sum_{j=0}^{2M-1}e^{i\pi mj/(2M)}$ equals $2M$
+if $4M\mid m$ and $0$ otherwise (its ratio $e^{i\pi m/(2M)}$ satisfies
+$(e^{i\pi m/(2M)})^{2M}=1$). Here $k\pm\ell$ are even, $0<k+\ell<4M$, and
+$|k-\ell|<2M$; hence the sum is $M\delta_{k,\ell}$.
+\end{proof}
+
+\begin{theorem}[Cyclic Kronecker cosine transform]\label{thm:cosine}
+For $0\le j<M$,
+\begin{equation}\label{eq:cosine-forward}
+  d_j=\frac1M\sum_{\substack{1\le k<2M\\ k\text{ odd}}}\Lambda_k\cos\frac{k\pi j}{2M}.
+\end{equation}
+Conversely, for every odd $k$ with $1\le k<2M$,
+\begin{equation}\label{eq:cosine-inverse}
+  \Lambda_k=d_0+2\sum_{j=1}^{M-1}d_j\cos\frac{k\pi j}{2M}.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+By \eqref{eq:KLF} and Fourier inversion on $\Z/4M\Z$,
+\[
+  f_t-f_s=-\frac1{4M}\sum_{\ell\not\equiv0}\Lambda_\ell
+  \bigl(e^{-2\pi i\ell t/(4M)}-e^{-2\pi i\ell s/(4M)}\bigr);
+\]
+the principal-character term cancels in the difference. Take $t=2M-j$ and
+$s=j$. Since $e^{-2\pi i\ell(2M-j)/(4M)}=(-1)^\ell e^{2\pi i\ell j/(4M)}$, the
+terms with even $\ell$ cancel after pairing $\ell$ with $4M-\ell$ and using
+\eqref{eq:Lambda-symmetry}. For odd $\ell$ the paired contribution is a cosine,
+and \eqref{eq:cosine-forward} follows. \Cref{lem:orthogonality} inverts it,
+giving \eqref{eq:cosine-inverse}.
+\end{proof}
+
+\begin{corollary}[Dirichlet-kernel form]\label{cor:dirichlet}
+Put $e_m=d_m-d_{m+1}$ for $0\le m<M$, with $d_M=0$. Then
+\[
+  \Lambda_k=\sum_{m=0}^{M-1}\frac{\sin\bigl((2m+1)k\pi/(4M)\bigr)}{\sin\bigl(k\pi/(4M)\bigr)}\,e_m .
+\]
+\end{corollary}
+
+\begin{proof}
+Substitute $d_j=\sum_{m=j}^{M-1}e_m$ into \eqref{eq:cosine-inverse}. The
+coefficient of $e_m$ is $1+2\sum_{j=1}^m\cos(j\theta)$ with
+$\theta=k\pi/(2M)$, which is the Dirichlet kernel
+$\sin((2m+1)\theta/2)/\sin(\theta/2)$.
+\end{proof}
+
+\subsection{The main arithmetic theorem}
+
+\begin{theorem}[Main arithmetic theorem]\label{thm:main}
+Let $D<0$ be a fundamental discriminant with $5\mid D$ and $D/5$ odd, suppose
+$\Cl(K)=\langle g\rangle\simeq C_{4M}$ with $M\ge1$, and assume that the
+class $\p$ of the prime above $5$ is the involution $g^{2M}$. For $0\le j<M$ put
+\[
+  R_j=\frac{F(g^{2M-j})}{F(g^j)},\qquad Y_j=R_j+R_j^{-1}.
+\]
+Let $\sigma=\sigma_g$ generate $\Gal(H/K)$. Then
+\begin{align}
+  \Q(R_j)&=H^{\langle c\rangle},\label{eq:main-field}\\
+  R_j^{\sigma^{2M}}&=R_j^{-1},\label{eq:main-halfturn}\\
+  \Q(Y_j)&=H^{\langle c,\sigma^{2M}\rangle}.\label{eq:main-trace}
+\end{align}
+Consequently
+\begin{equation}\label{eq:main-degrees}
+  [\Q(R_j):\Q]=4M,\qquad [\Q(Y_j):\Q]=2M,\qquad
+  [\Q(\sqrt5,Y_j):\Q(\sqrt5)]=M .
+\end{equation}
+When $4M=2^r$ these degrees are $2^r$, $2^{r-1}$ and $2^{r-2}$.
+\end{theorem}
+
+\begin{remark}\label{rem:hyp}
+If $|D|>20$, the prime above $5$ is never principal (the norm form does not
+represent $5$), so it has order exactly $2$; in a cyclic group of even order
+it is therefore automatically the unique involution $g^{2M}$. The hypothesis
+on $\p$ only excludes $D=-15,-20$, which do not have class number divisible
+by $4$ anyway.
+\end{remark}
+
+The proof occupies \cref{sec:weber}: the cosine transform supplies
+primitivity, generalized Weber functions place a lower power of $R_j$ in $H$,
+and a ray-class cancellation removes the final square root.

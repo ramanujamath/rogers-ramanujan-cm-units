@@ -1,0 +1,83 @@
+\section{Field descent and explicit split examples}\label{sec:split-examples}
+
+The local involution also explains the reciprocal shape of the relative
+minimal polynomial. Put $\nu=\xi-\xi^{-1}$. By \eqref{eq:morton-action},
+$\nu\in H$; since $\xi^2-\nu\xi-1=0$ and $[L:H]=2$, we obtain the following.
+
+\begin{corollary}[Hilbert-field descent]\label{cor:descent}
+One has $H_K=K(\xi-\xi^{-1})$. If $Q_K(Y)$ is the degree-$h_K$ minimal
+polynomial of $\nu=\xi-\xi^{-1}$ over $K$, then the minimal polynomial of $\xi$
+over $K$ is
+\begin{equation}\label{eq:descent}
+  P_{\xi,K}(X)=X^{h_K}Q_K(X-X^{-1}),
+\end{equation}
+and consequently $X^{2h_K}P_{\xi,K}(-1/X)=(-1)^{h_K}P_{\xi,K}(X)$.
+\end{corollary}
+
+In the three examples below $s=\sqrt D$ (positive imaginary part), and the
+relative factors are obtained by factoring Morton's polynomials
+\cite[Table~1]{Morton} over $K$. In each case direct multiplication shows that
+$P_D(X)\,\ol{P_D}(X)$ is the irreducible polynomial $p_D(X)\in\Z[X]$ of $\xi$
+over $\Q$ listed by Morton; thus the relative factors are exact, not numerical
+recognitions.
+
+\subsection{\texorpdfstring{Discriminant $-31$}{Discriminant -31}}
+Let $s=\sqrt{-31}$, $w=(13+s)/2$ and $\xi=r\bigl((13+s)/10\bigr)$. Here
+$\Cl(K)\simeq C_3$ and $\A\simeq C_6$. The relative polynomial is
+\begin{equation}\label{eq:P31}
+  P_{31}(X)=X^6-\tfrac{1+s}{2}X^5+\tfrac{-3+s}{2}X^4+5X^3+\tfrac{3-s}{2}X^2-\tfrac{1+s}{2}X-1 .
+\end{equation}
+It satisfies $X^6P_{31}(-1/X)=-P_{31}(X)$, and with $Y=X-X^{-1}$,
+$P_{31}(X)=X^3Q_{31}(Y)$, where
+\begin{equation}\label{eq:Q31}
+  Q_{31}(Y)=Y^3-\tfrac{1+s}{2}Y^2+\tfrac{3+s}{2}Y+4-s
+\end{equation}
+is the Hilbert-field polynomial of $\xi-\xi^{-1}$.
+
+Let $\hatx(\chi_k)$ be the $C_6$ Fourier coefficients of \cref{cor:odd-dft}. The
+quadratic mode is
+\begin{equation}\label{eq:31-mode}
+  \hatx(\chi_3)=-\frac13\arcosh\bigl(56+25\sqrt5\bigr),
+  \qquad\text{hence}\qquad
+  L_\m(1,\chi_3)=\frac{2\pi}{3\sqrt{155}}\arcosh\bigl(56+25\sqrt5\bigr).
+\end{equation}
+The equality with the ramified value of \cref{ex:155} is not accidental.
+Darmon--Lauder--Rotger describe the same level-$155$ dihedral Artin
+representation both as the induction of a quartic class character of
+$\Q(\sqrt{-155})$ and as the induction of a quadratic character of
+$\Q(\sqrt{-31})$ ramified at a prime above $5$ \cite[Example~4.4]{DLR}, so the
+two Hecke $L$-series agree. Combining this identification with the exact
+$D=-155$ evaluation gives \eqref{eq:31-mode}. The two remaining local-new modes
+belong to the conjugate sextic characters; no numerical recognition of them is
+used in any theorem.
+
+\subsection{\texorpdfstring{Discriminant $-59$}{Discriminant -59}}
+Let $s=\sqrt{-59}$ and $\xi=r\bigl((21+s)/10\bigr)$. Again $h_K=3$ and
+$\A\simeq C_6$. The relative factor is
+\begin{equation}\label{eq:P59}
+  P_{59}(X)=X^6-2X^5+\tfrac{1-s}{2}X^4+\tfrac{-1+s}{2}X^2-2X-1,
+\end{equation}
+and under $Y=X-X^{-1}$ it reduces to
+\begin{equation}\label{eq:Q59}
+  Q_{59}(Y)=Y^3-2Y^2+\tfrac{7-s}{2}Y-4 .
+\end{equation}
+Thus $K(\xi-\xi^{-1})=H_K$ is visible directly from a compact cubic.
+
+\subsection{\texorpdfstring{Discriminant $-79$}{Discriminant -79}}
+Let $s=\sqrt{-79}$, $\ol\omega=(1-s)/2$, and
+$\xi=r\bigl((11+s)/10\bigr)$, so $w=(11+s)/2$. Here $h_K=5$ and $[K(\xi):K]=10$.
+The relative factor of Morton's degree-$20$ polynomial having $\xi$ as a root is
+\begin{equation}\label{eq:P79}
+\begin{aligned}
+  P_{79}(X)={}&X^{10}+(5-\ol\omega)X^8-(5+2\ol\omega)X^7-(10+2\ol\omega)X^6
+  +(4\ol\omega-19)X^5\\
+  &+(10+2\ol\omega)X^4-(5+2\ol\omega)X^3+(\ol\omega-5)X^2-1 .
+\end{aligned}
+\end{equation}
+Again $X^{10}P_{79}(-1/X)=-P_{79}(X)$, and $P_{79}(X)=X^5Q_{79}(X-X^{-1})$ with
+\begin{equation}\label{eq:Q79}
+  Q_{79}(Y)=Y^5+(10-\ol\omega)Y^3-(5+2\ol\omega)Y^2+(10-5\ol\omega)Y-29 .
+\end{equation}
+(The conjugate factor, with $\omega=(1+s)/2$ in place of $\ol\omega$, has the
+root $\ol\xi$.) The five local-new Fourier modes consist of one quadratic
+character and two complex-conjugate pairs of order-$10$ characters.

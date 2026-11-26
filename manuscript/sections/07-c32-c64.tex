@@ -1,0 +1,85 @@
+\section{\texorpdfstring{Two further ramified stages: $C_{32}$ and $C_{64}$}{Two further ramified stages: C32 and C64}}\label{sec:c32-c64}
+
+The preceding examples already illustrate the transform in closed form. We
+record two further cases of larger class number. They are not used in the
+proof of \cref{thm:main}; they show that the same algebraic and interval
+method continues to give exact class polynomials and explicit higher-order
+Hecke values.
+
+\subsection{\texorpdfstring{The case $D=-3295$}{The case D=-3295}}
+Put $D=-3295=-5\cdot659$. Gauss composition gives
+\[
+  \Cl(K)=\langle g\rangle\simeq C_{32},\qquad g=[2,-1,412],\qquad g^{16}=[5,5,166].
+\]
+For $0\le j<8$ let $R_j=F(g^{16-j})/F(g^j)$. We recompute the full $C_{32}$ power
+table by Gauss composition and construct the thirty-two conjugates of
+$U_j=R_j^6$ from one level-$5$ system. The eta products are enclosed with
+truncation length at most $2688$; the resulting coefficient intervals have
+radius less than $2.4\cdot10^{-145}$. \Cref{lem:lattice} then determines the
+norm polynomials uniquely, and exact factorization recovers the degrees
+predicted by \cref{thm:main}: $32$ for $R_j$, $16$ for $Y_j=R_j+R_j^{-1}$, and
+$8$ over $\Q(\sqrt5)$.
+
+A representative genus-field equation comes from the last mirror: $Y=Y_7$ is a
+root of
+\begin{equation}\label{eq:3295-octic}
+\begin{aligned}
+  0={}&Y^8+(32-22\sqrt5)Y^7+(4603-2012\sqrt5)Y^6+\tfrac{100093-44783\sqrt5}{2}Y^5\\
+  &+(217850-97589\sqrt5)Y^4+(445906-199556\sqrt5)Y^3+(418832-187201\sqrt5)Y^2\\
+  &+\tfrac{298331-133801\sqrt5}{2}Y+\tfrac{39603-17711\sqrt5}{2}.
+\end{aligned}
+\end{equation}
+All eight odd modes are given exactly by
+\begin{equation}\label{eq:3295-modes}
+  \Lambda_k=\log R_0+2\sum_{j=1}^{7}\log R_j\cos\frac{k\pi j}{16},\qquad
+  L_K(1,\chi_k)=\frac{2\pi}{\sqrt{3295}}\Lambda_k,\qquad k\text{ odd}.
+\end{equation}
+For example, $L_K(1,\chi_1)=2.926251025060943\ldots$ and
+$L_K(1,\chi_{15})=0.367360614679352\ldots$. The norm-$5$ mirror gives
+$\RC_{659}=5\sqrt5/R_0^3$ and, by \eqref{eq:S-from-C},
+\[
+  S\bigl(e^{-\pi/\sqrt{3295}}\bigr)=1.618033988749894063219077650\ldots .
+\]
+
+\subsection{\texorpdfstring{The case $D=-8495$}{The case D=-8495}}
+Now put $D=-8495=-5\cdot1699$. Gauss composition gives
+\[
+  \Cl(K)=\langle g\rangle\simeq C_{64},\qquad g=[2,-1,1062],\qquad g^{32}=[5,5,426].
+\]
+For the sixteen mirrors $R_j=F(g^{32-j})/F(g^j)$, $0\le j<16$, we recompute the
+cyclic power table and construct a $64$-element level-$5$ system. By
+\cref{lem:lattice}, reciprocality reduces the finest coefficient spacing to
+$125^{-32}$. Eta-product enclosures with truncation length at most $5786$ give
+coefficient intervals of radius less than $2.8\cdot10^{-82}<\tfrac12\,125^{-32}$.
+Exact irreducibility, reciprocal trace descent and factorization over
+$\Q(\sqrt5)$ then give degree $64$ for $R_j$, $32$ for $Y_j$ and $16$ over
+$\Q(\sqrt5)$, again as in \cref{thm:main}. The inverse cosine transform
+separates all sixteen odd modes:
+\begin{equation}\label{eq:8495-modes}
+  \Lambda_k=\log R_0+2\sum_{j=1}^{15}\log R_j\cos\frac{k\pi j}{32},\qquad
+  L_K(1,\chi_k)=\frac{2\pi}{\sqrt{8495}}\Lambda_k,\qquad k\text{ odd};
+\end{equation}
+for example $L_K(1,\chi_3)=4.281325086211408\ldots$ and
+$L_K(1,\chi_{29})=0.206180862376204\ldots$. The corresponding alternating value is
+given by $\RC_{1699}=5\sqrt5/R_0^3$ and \eqref{eq:S-from-C}:
+\[
+  S\bigl(e^{-\pi/\sqrt{8495}}\bigr)=1.618033988749894848204586578\ldots .
+\]
+
+\begin{remark}[Degree hierarchy]\label{rem:hierarchy}
+Together with the $C_8$ and $C_{16}$ cases, these examples realize the sequence
+\begin{center}
+\begin{tabular}{cccc}
+\toprule
+$\Cl(K)$ & $[\Q(R_j):\Q]$ & $[\Q(Y_j):\Q]$ & $[\Q(\sqrt5,Y_j):\Q(\sqrt5)]$\\
+\midrule
+$C_8$ & 8 & 4 & 2\\
+$C_{16}$ & 16 & 8 & 4\\
+$C_{32}$ & 32 & 16 & 8\\
+$C_{64}$ & 64 & 32 & 16\\
+\bottomrule
+\end{tabular}
+\end{center}
+\Cref{thm:main} proves this pattern uniformly; the calculations above provide
+explicit class polynomials and singular values but are not used in its proof.
+\end{remark}

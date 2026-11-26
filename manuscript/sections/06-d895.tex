@@ -1,0 +1,194 @@
+\section{\texorpdfstring{The cyclic case of class number 16: $D=-895$}{The cyclic case of class number 16: D=-895}}\label{sec:d895}
+
+Let $D=-895=-5\cdot179$. The reduced form $g=[2,1,112]$ has order $16$, so
+\[
+  \Cl(-895)=\langle g\rangle\simeq C_{16},\qquad \p=g^8=[5,5,46].
+\]
+Here $M=4$, and the four mirrors are
+\[
+  R_0=\frac{F(g^8)}{F(1)},\quad R_1=\frac{F(g^7)}{F(g)},\quad
+  R_2=\frac{F(g^6)}{F(g^2)},\quad R_3=\frac{F(g^5)}{F(g^3)} .
+\]
+Numerically,
+\begin{align*}
+  R_0&=235.329995174721387634091727\ldots, & R_1&=10.258790189890517162985542\ldots,\\
+  R_2&=2.169677396369514425117150\ldots, & R_3&=0.929524693702105431173609\ldots .
+\end{align*}
+
+\subsection{One level-5 system for all four mirrors}
+The following $5$-system is ordered by the powers $g^m$:
+\begin{center}
+\begin{tabular}{rrrr@{\qquad}rrrr}
+\toprule
+$m$ & $A_m$ & $B_m$ & $C_m$ & $m$ & $A_m$ & $B_m$ & $C_m$\\
+\midrule
+0 & 1 & $-5$ & 230 & 8 & 46 & $-5$ & 5\\
+1 & 2 & 5 & 115 & 9 & 23 & $-5$ & 10\\
+2 & 4 & $-15$ & 70 & 10 & 14 & 15 & 20\\
+3 & 8 & $-15$ & 35 & 11 & 7 & 15 & 40\\
+4 & 14 & 55 & 70 & 12 & 14 & $-55$ & 70\\
+5 & 7 & $-15$ & 40 & 13 & 8 & 15 & 35\\
+6 & 14 & $-15$ & 20 & 14 & 4 & 15 & 70\\
+7 & 23 & 5 & 10 & 15 & 2 & $-5$ & 115\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every row satisfies
+\[
+  (A_m,5)=1,\qquad 5\mid C_m,\qquad B_m\equiv5\pmod{10}.
+\]
+With $\tau_m=(-B_m+\sqrt{-895})/(2A_m)$, the point $\tau_m/5$ is represented by
+$[5A_m,B_m,C_m/5]$, which lies in the class $g^{m+8}$. \Cref{thm:level5} gives,
+for $0\le m\le3$,
+\begin{equation}\label{eq:895-level5}
+  R_m=\frac{|\wf(\tau_m)|^2}{\sqrt5}.
+\end{equation}
+Put $Z_m=\wf(\tau_m)^6$. By \cref{fact:EM}(a) the $Z_m$ form the complete set of
+class-group conjugates, $\sigma^i(Z_m)=Z_{m+i}$. Since complex conjugation acts
+dihedrally, the sixteen conjugates of
+$U_m=R_m^6=Z_m\ol{Z_m}/125$ are
+\begin{equation}\label{eq:895-conjugates}
+  U_{m,i}=\frac{Z_{m+i}\,\ol{Z_{m-i}}}{125},\qquad 0\le i<16,
+\end{equation}
+with indices modulo $16$.
+
+\subsection{Mirror polynomials and exact certification}
+Write
+\[
+  P_m(X)=X^{16}+a_{m,1}X^{15}+\dots+a_{m,7}X^9+a_{m,8}X^8+a_{m,7}X^7+\dots+a_{m,1}X+1 ,
+\]
+with
+\begin{center}
+\begin{tabular}{rrrrrrrrr}
+\toprule
+$m$ & $a_{m,1}$ & $a_{m,2}$ & $a_{m,3}$ & $a_{m,4}$ & $a_{m,5}$ & $a_{m,6}$ & $a_{m,7}$ & $a_{m,8}$\\
+\midrule
+0 & $-237$ & 498 & $-24888$ & 42088 & 1152 & 95508 & $-498078$ & 767733\\
+1 & 7 & 335 & $-5307$ & 3689 & $-41217$ & 115314 & $-259744$ & 323219\\
+2 & 39 & 524 & 3033 & 9488 & 11772 & $-21138$ & $-107913$ & $-154087$\\
+3 & 11 & 132 & 311 & $-8$ & $-315$ & 2565 & $-5442$ & 5409\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{lemma}[Reciprocal denominator lattice]\label{lem:lattice}
+In the setting of \cref{thm:main}, let $h=4M$, fix a $5$-system with CM points
+$\tau_i$ in the classes $g^i$, put $Z_i=\wf(\tau_i)^6$, and for a fixed
+$0\le j<M$ let
+\[
+  U_i=\frac{Z_{j+i}\,\ol{Z_{j-i}}}{125},\qquad
+  Q_j(U)=\prod_{i=0}^{h-1}(U-U_i)=U^h+b_{j,1}U^{h-1}+\dots+b_{j,h}.
+\]
+Then $b_{j,k}\in125^{-\min(k,h-k)}\Z$ for $0\le k\le h$. Consequently an
+interval containing $b_{j,k}$ of radius strictly less than
+$\tfrac12\,125^{-\min(k,h-k)}$ determines $b_{j,k}$ uniquely.
+\end{lemma}
+
+\begin{proof}
+By \cref{fact:EM}(a) and the dihedral action of $c$, the $U_i$ are the
+images of $U_j=R_j^6$ under $\Gal(H/\Q)$, and they are pairwise distinct by
+\cref{thm:powered}; so $Q_j\in\Q[U]$. By \cref{fact:EM}(a) every $Z_i$ is an
+algebraic integer, so the $k$th elementary symmetric polynomial in the $U_i$
+is $125^{-k}$ times an algebraic integer; being rational,
+$b_{j,k}\in125^{-k}\Z$. By \eqref{eq:U-halfturn} the half-turn sends $U_j$ to
+$U_j^{-1}$, so the root set of $Q_j$ is closed under inversion, $b_{j,h}=1$, and
+$Q_j$ is reciprocal: $b_{j,k}=b_{j,h-k}\in125^{-(h-k)}\Z$. Intersecting the two
+lattices gives the assertion.
+\end{proof}
+
+\begin{theorem}[All four mirrors for $D=-895$]\label{thm:895}
+For $m=0,1,2,3$ the polynomial $P_m$ is irreducible over $\Q$ and $P_m(R_m)=0$.
+Thus every mirror has degree $16$ over $\Q$.
+\end{theorem}
+
+\begin{proof}
+For $\tau\in\mathfrak H$, $q=e^{2\pi i\tau}$ and $N\ge1$ put
+$\eta_N(\tau)=e^{\pi i\tau/12}\prod_{n=1}^N(1-q^n)$ and $\rho=|q|$. Since
+$|\log(1-z)|\le|z|/(1-|z|)$ for $|z|<1$, the omitted tail satisfies
+\begin{equation}\label{eq:tail}
+  \Bigl|\sum_{n>N}\log(1-q^n)\Bigr|\le\frac{\rho^{N+1}}{(1-\rho)(1-\rho^{N+1})}.
+\end{equation}
+We evaluate the sixteen values $Z_m$ by complex interval arithmetic using
+\eqref{eq:tail}; the maximal truncation length is $N=1053$. For $m=0,1,2,3$ let
+$Q_m(U)=\prod_{i=0}^{15}(U-U_{m,i})$. Here $h=16$, so by \cref{lem:lattice} no
+coefficient spacing is finer than $125^{-8}$. The coefficient intervals have
+radius less than $9.4\cdot10^{-110}<\tfrac12\,125^{-8}$ and hence determine every
+$Q_m$ uniquely. Exact polynomial arithmetic then verifies
+$P_m(X)\mid Q_m(X^6)$ for $m=0,1,2,3$. The interval for the positive number
+$R_m$ excludes zero from the complementary factor, so $P_m(R_m)=0$. Exact
+factorization over $\Z$ proves each $P_m$ irreducible.
+\end{proof}
+
+\subsection{\texorpdfstring{Compact quartics over $\Q(\sqrt5)$}{Compact quartics over Q(sqrt5)}}
+The reciprocal degree-$16$ equations admit a smaller description. Put
+$Y_m=R_m+R_m^{-1}$. Then $Y_m$ is a root of the following quartic over
+$\Q(\sqrt5)$ (with $\sqrt5>0$):
+\begin{align}
+  0&=Y_0^4-\tfrac{237+103\sqrt5}{2}Y_0^3-\tfrac{291+225\sqrt5}{2}Y_0^2+\tfrac{225+409\sqrt5}{2}Y_0+1288+447\sqrt5,\label{eq:q0}\\
+  0&=Y_1^4+\tfrac{7-11\sqrt5}{2}Y_1^3+(233-110\sqrt5)Y_1^2+\tfrac{-937+377\sqrt5}{2}Y_1+411-118\sqrt5,\label{eq:q1}\\
+  0&=Y_2^4+\tfrac{39+9\sqrt5}{2}Y_2^3+\tfrac{237+69\sqrt5}{2}Y_2^2-\tfrac{309+225\sqrt5}{2}Y_2-382-219\sqrt5,\label{eq:q2}\\
+  0&=Y_3^4+\tfrac{11-\sqrt5}{2}Y_3^3+\tfrac{95-43\sqrt5}{2}Y_3^2+\tfrac{-181+59\sqrt5}{2}Y_3+\tfrac{123-55\sqrt5}{2}.\label{eq:q3}
+\end{align}
+Each quartic times its Galois conjugate is an octic $O_m$ over $\Q$ with
+$X^8O_m(X+X^{-1})=P_m(X)$. The relevant roots are isolated by
+\begin{align*}
+  235.3342445267&<Y_0<235.3342445268, & 10.3562675708&<Y_1<10.3562675710,\\
+  2.6305754089&<Y_2<2.6305754091, & 2.0053433424&<Y_3<2.0053433426,
+\end{align*}
+and, since $R_0,R_1,R_2>1>R_3$,
+\begin{equation}\label{eq:895-R-from-Y}
+  R_m=\frac{Y_m+\sqrt{Y_m^2-4}}{2}\ (m=0,1,2),\qquad R_3=\frac{Y_3-\sqrt{Y_3^2-4}}{2}.
+\end{equation}
+Thus all four mirrors are specified by quartics over the same quadratic field
+$\Q(\sqrt5)$, in accordance with \eqref{eq:main-degrees}.
+
+\begin{remark}[Independent level-4 realization of $R_3$]\label{rem:level4}
+The fourth mirror also satisfies
+\[
+  R_3=\frac12\Bigl|\frac{\eta(\tau_3'/4)}{\eta(\tau_3')}\Bigr|^2,\qquad
+  \tau_3'=\frac{-1+\sqrt{-895}}{16}.
+\]
+A level-$4$ generalized-Weber calculation gives the same polynomial $P_3$
+independently. The level-$5$ calculation above is preferable because it
+handles all four mirrors simultaneously.
+\end{remark}
+
+\subsection{All four odd class-character values}
+Put $d_m=\log R_m$. The inverse cosine transform \eqref{eq:cosine-inverse} gives
+the four odd modes explicitly:
+\begin{align}
+  \Lambda_1&=d_0+\sqrt{2+\sqrt2}\,d_1+\sqrt2\,d_2+\sqrt{2-\sqrt2}\,d_3,\label{eq:895-L1}\\
+  \Lambda_3&=d_0+\sqrt{2-\sqrt2}\,d_1-\sqrt2\,d_2-\sqrt{2+\sqrt2}\,d_3,\\
+  \Lambda_5&=d_0-\sqrt{2-\sqrt2}\,d_1-\sqrt2\,d_2+\sqrt{2+\sqrt2}\,d_3,\\
+  \Lambda_7&=d_0-\sqrt{2+\sqrt2}\,d_1+\sqrt2\,d_2-\sqrt{2-\sqrt2}\,d_3.\label{eq:895-L7}
+\end{align}
+Since $L_K(1,\chi_k)=2\pi\Lambda_k/\sqrt{895}$, we obtain
+\begin{align*}
+  L_K(1,\chi_1)&=2.268740533538334759252363284\ldots,\\
+  L_K(1,\chi_3)&=1.319470763923675756120338522\ldots,\\
+  L_K(1,\chi_5)&=0.514275485895935414478872584\ldots,\\
+  L_K(1,\chi_7)&=0.485261960685057495469316063\ldots .
+\end{align*}
+For a more symmetric exact form, set
+\[
+  \alpha_m=\arcosh(Y_m/2)\quad(m=0,1,2),\qquad \alpha_3=-\arcosh(Y_3/2),
+\]
+where each $Y_m$ is the isolated quartic root.
+Then $\alpha_m=\log R_m$, so for example
+\begin{equation}\label{eq:895-arcosh}
+  L_K(1,\chi_1)=\frac{2\pi}{\sqrt{895}}\Bigl(\alpha_0+\sqrt{2+\sqrt2}\,\alpha_1+\sqrt2\,\alpha_2+\sqrt{2-\sqrt2}\,\alpha_3\Bigr),
+\end{equation}
+and similarly for the other three. Thus the $C_{16}$ example separates four
+genuinely non-genus Hecke values using only quartic algebraic inputs over
+$\Q(\sqrt5)$.
+
+\subsection{The alternating Rogers--Ramanujan value}
+The first mirror also gives an exact singular value. By \cref{prop:ramanathan}
+and \eqref{eq:895-R-from-Y},
+$\RC_{179}=S(e^{-\pi/\sqrt{895}})^{-5}+11-S(e^{-\pi/\sqrt{895}})^5=5\sqrt5/R_0^3$,
+and \eqref{eq:S-from-C} gives
+\[
+  S\bigl(e^{-\pi/\sqrt{895}}\bigr)
+  =\Bigl(\frac{11-\RC_{179}+\sqrt{(11-\RC_{179})^2+4}}{2}\Bigr)^{1/5}
+  =1.618033963919376184274212967\ldots .
+\]

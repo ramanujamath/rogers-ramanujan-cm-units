@@ -1,0 +1,95 @@
+
+== Class group
+  [ok]   h(-895) = 16 and [2,1,112] has order 16
+  [ok]   g^8 = [5,5,46] (the ramified prime above 5)
+  [ok]   R_0 = F(g^8)/F(g^0) = 235.329995174721387634091727...
+  [ok]   R_1 = F(g^7)/F(g^1) = 10.258790189890517162985542...
+  [ok]   R_2 = F(g^6)/F(g^2) = 2.169677396369514425117150...
+  [ok]   R_3 = F(g^5)/F(g^3) = 0.929524693702105431173609...
+
+== Level-5 system table
+  [ok]   every row has discriminant -895
+  [ok]   every row: (A,5)=1, 5|C, B = 5 mod 10
+  [ok]   row m represents the class g^m
+  [ok]   [5A, B, C/5] (the point tau_m/5) represents g^{m+8}
+  [ok]   (38): R_0 = |w5(tau_0)|^2/sqrt5 (120 digits)
+  [ok]   (38): R_1 = |w5(tau_1)|^2/sqrt5 (120 digits)
+  [ok]   (38): R_2 = |w5(tau_2)|^2/sqrt5 (120 digits)
+  [ok]   (38): R_3 = |w5(tau_3)|^2/sqrt5 (120 digits)
+
+== Lemma 7.1 / Theorem 7.2 certificate
+  [ok]   m=0: U_{m,0} = R_m^6
+  [ok]   m=0: half-turn conjugate U_{m,8} = R_m^-6 (cf. (21))
+  [ok]   m=0: scaled coefficients of Q_m within 7.8e-90 of integers (imag 1.7e-109)
+  [ok]   m=0: Q_m is reciprocal
+  [ok]   m=0: P_0(X) divides Q_0(X^6) exactly
+  [ok]   m=0: P_0 irreducible over Q (irreducible mod 7)
+  [ok]   m=0: P_0(R_0) = 0 (|value| = 4.7e-101)
+  [ok]   m=1: U_{m,0} = R_m^6
+  [ok]   m=1: half-turn conjugate U_{m,8} = R_m^-6 (cf. (21))
+  [ok]   m=1: scaled coefficients of Q_m within 1.8e-90 of integers (imag 5.7e-110)
+  [ok]   m=1: Q_m is reciprocal
+  [ok]   m=1: P_1(X) divides Q_1(X^6) exactly
+  [ok]   m=1: P_1 irreducible over Q (irreducible mod 7)
+  [ok]   m=1: P_1(R_1) = 0 (|value| = 9.8e-125)
+  [ok]   m=2: U_{m,0} = R_m^6
+  [ok]   m=2: half-turn conjugate U_{m,8} = R_m^-6 (cf. (21))
+  [ok]   m=2: scaled coefficients of Q_m within 2.3e-93 of integers (imag 2.5e-111)
+  [ok]   m=2: Q_m is reciprocal
+  [ok]   m=2: P_2(X) divides Q_2(X^6) exactly
+  [ok]   m=2: P_2 irreducible over Q (irreducible mod 7)
+  [ok]   m=2: P_2(R_2) = 0 (|value| = 2.2e-130)
+  [ok]   m=3: U_{m,0} = R_m^6
+  [ok]   m=3: half-turn conjugate U_{m,8} = R_m^-6 (cf. (21))
+  [ok]   m=3: scaled coefficients of Q_m within 7.3e-100 of integers (imag 3.0e-119)
+  [ok]   m=3: Q_m is reciprocal
+  [ok]   m=3: P_3(X) divides Q_3(X^6) exactly
+  [ok]   m=3: P_3 irreducible over Q (irreducible mod 7)
+  [ok]   m=3: P_3(R_3) = 0 (|value| = 4.9e-137)
+
+== Quartics (41)-(44) over Q(sqrt5)
+  [ok]   m=0: quartic x conjugate = octic over Q, and X^8 octic(X+1/X) = P_0(X)
+  [ok]   m=0: Y_0 = R_m + 1/R_m is a root of quartic (41) (sqrt5 > 0)
+  [ok]   m=0: 235.3342445267 < Y_0 < 235.3342445268
+  [ok]   m=0: the interval isolates exactly one real root of the quartic
+  [ok]   m=0: formula (45) recovers R_0
+  [ok]   m=1: quartic x conjugate = octic over Q, and X^8 octic(X+1/X) = P_1(X)
+  [ok]   m=1: Y_1 = R_m + 1/R_m is a root of quartic (42) (sqrt5 > 0)
+  [ok]   m=1: 10.3562675708 < Y_1 < 10.3562675710
+  [ok]   m=1: the interval isolates exactly one real root of the quartic
+  [ok]   m=1: formula (45) recovers R_1
+  [ok]   m=2: quartic x conjugate = octic over Q, and X^8 octic(X+1/X) = P_2(X)
+  [ok]   m=2: Y_2 = R_m + 1/R_m is a root of quartic (43) (sqrt5 > 0)
+  [ok]   m=2: 2.6305754089 < Y_2 < 2.6305754091
+  [ok]   m=2: the interval isolates exactly one real root of the quartic
+  [ok]   m=2: formula (45) recovers R_2
+  [ok]   m=3: quartic x conjugate = octic over Q, and X^8 octic(X+1/X) = P_3(X)
+  [ok]   m=3: Y_3 = R_m + 1/R_m is a root of quartic (44) (sqrt5 > 0)
+  [ok]   m=3: 2.0053433424 < Y_3 < 2.0053433426
+  [ok]   m=3: the interval isolates exactly one real root of the quartic
+  [ok]   m=3: formula (45) recovers R_3
+
+== Odd modes (46)-(50) and the printed L-values
+  [ok]   Lambda_1: displayed cosine coefficients agree with (5)
+  [ok]   Lambda_3: displayed cosine coefficients agree with (5)
+  [ok]   Lambda_5: displayed cosine coefficients agree with (5)
+  [ok]   Lambda_7: displayed cosine coefficients agree with (5)
+  [ok]   L_K(1,chi_1) = 2.268740533538334759252363284... (cosine transform)
+  [ok]   L_K(1,chi_1) by theta series = 2.268740533538335 (root number 1.000000000000)
+  [ok]   L_K(1,chi_3) = 1.319470763923675756120338522... (cosine transform)
+  [ok]   L_K(1,chi_3) by theta series = 1.319470763923676 (root number 1.000000000000)
+  [ok]   L_K(1,chi_5) = 0.514275485895935414478872584... (cosine transform)
+  [ok]   L_K(1,chi_5) by theta series = 0.514275485895935 (root number 1.000000000000)
+  [ok]   L_K(1,chi_7) = 0.485261960685057495469316063... (cosine transform)
+  [ok]   L_K(1,chi_7) by theta series = 0.485261960685058 (root number 1.000000000000)
+  [ok]   a_m = log R_m (arcosh form, a_3 with minus sign)
+
+== Section 7.5: alternating value
+  [ok]   C_179 = S^-5 + 11 - S^5 equals 5 sqrt5 / R_0^3
+  [ok]   (51) radical formula reproduces S(e^{-pi/sqrt895})
+  [ok]   S(e^{-pi/sqrt895}) = 1.618033963919376184274212967...
+
+== Remark 7.3: level-4 realisation of R_3
+  [ok]   R_3 = (1/2)|eta(tau_3/4)/eta(tau_3)|^2
+
+-- check_d895: 79 passed, 0 failed

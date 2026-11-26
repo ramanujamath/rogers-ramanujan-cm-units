@@ -1,0 +1,196 @@
+\section{Notation and standard facts}\label{sec:prelim}
+
+This section fixes the notation used throughout and lists, as numbered facts,
+the classical results that the proofs rely on.
+
+\subsection{\texorpdfstring{$q$-series and modular functions}{q-series and modular functions}}
+For $\tau$ in the upper half-plane $\mathfrak{H}$ we write $q=e^{2\pi i\tau}$,
+$(a;q)_\infty=\prod_{n\ge0}(1-aq^n)$, and use the principal branch for
+fractional powers of $q$, so that $q^{\alpha}=e^{2\pi i\alpha\tau}$. Let
+\[
+  \chi_5(n)=\Bigl(\frac n5\Bigr)
+\]
+be the quadratic character modulo $5$. The \emph{Dedekind eta function} is
+$\eta(\tau)=q^{1/24}(q;q)_\infty$. Its $q$-expansion has real coefficients, so
+$\eta(-\ol\tau)=\ol{\eta(\tau)}$, and
+\begin{equation}\label{eq:eta-inversion}
+  \eta(-1/\tau)=\sqrt{-i\tau}\,\eta(\tau),\qquad\text{hence}\qquad
+  |\eta(-1/\tau)|=|\tau|^{1/2}|\eta(\tau)| .
+\end{equation}
+The \emph{Rogers--Ramanujan continued fraction} is the function $r(\tau)$
+displayed in the introduction; by the Jacobi triple product it has the Euler
+product
+\begin{equation}\label{eq:rr-euler}
+  r(\tau)=q^{1/5}\prod_{n\ge1}(1-q^n)^{\chi_5(n)} .
+\end{equation}
+For real $0<q<1$ we also use Ramanujan's notation $R(q)=r(\tau)$, and the
+\emph{alternating} continued fraction
+\[
+  S(q)=-R(-q)=q^{1/5}\prod_{n\ge1}\bigl(1-(-q)^n\bigr)^{\chi_5(n)},
+\]
+where $(-q)^{1/5}=-q^{1/5}$. Ramanujan's class invariants are
+$G_n=2^{-1/4}q^{-1/24}\prod_{k\ge1}(1+q^{2k-1})$ with $q=e^{-\pi\sqrt n}$, for
+real $n>0$. We write $B_2(x)=x^2-x+\tfrac16$ for the second Bernoulli
+polynomial.
+
+The level-$5$ \emph{generalized Weber function} of Enge--Morain \cite{EngeMorain}
+is
+\[
+  \wf(\tau)=\frac{\eta(\tau/5)}{\eta(\tau)} ,
+\]
+and $W_5z=-5/z$ denotes the Fricke involution of level $5$.
+
+For a rational vector $(a_1,a_2)\notin\Z^2$ the \emph{Siegel function} is
+\[
+  g_{(a_1,a_2)}(\tau)=-q^{B_2(a_1)/2}e^{\pi ia_2(a_1-1)}
+  (1-q^{a_1}e^{2\pi ia_2})\prod_{n\ge1}(1-q^{n+a_1}e^{2\pi ia_2})(1-q^{n-a_1}e^{-2\pi ia_2}).
+\]
+
+\subsection{Quadratic forms, class groups and class fields}
+Throughout, $D<0$ is a fundamental discriminant, $K=\Q(\sqrt D)$, $\OK$ is its
+ring of integers, and $\sqrt D$ is the square root with positive imaginary
+part. We write $\Nm=\Nm_{K/\Q}$. A form $[a,b,c]$ means the primitive positive
+definite binary quadratic form $ax^2+bxy+cy^2$ of discriminant $b^2-4ac=D$; its
+\emph{CM point} is
+\[
+  z_{[a,b,c]}=\frac{-b+\sqrt D}{2a}\in\mathfrak{H}.
+\]
+Proper equivalence classes of forms are identified with ideal classes of $K$
+via $[a,b,c]\mapsto\bigl[a\Z+\tfrac{-b+\sqrt D}{2}\Z\bigr]$, and the group law
+is Gauss composition. Thus $\Cl(K)$ is the form class group, $h=h(D)=|\Cl(K)|$,
+the principal class is denoted $1$, the inverse of $[a,b,c]$ is $[a,-b,c]$, and
+for a class $A$ we write $z_A$ and $a_A$ for the CM point and leading
+coefficient of a fixed representative. (All quantities below that depend on
+$z_A$ depend only on $A$.)
+
+Let $H$ be the Hilbert class field of $K$ and $\sigma_A\in\Gal(H/K)$ the Artin
+symbol of $A\in\Cl(K)$. We write $c$ for complex conjugation (with respect to a
+fixed complex embedding of $H$); then $\Gal(H/\Q)=\Gal(H/K)\rtimes\langle c\rangle$
+with $c\sigma_A c=\sigma_A^{-1}$. When $\Cl(K)=\langle g\rangle$ is cyclic, we
+write $\sigma=\sigma_g$.
+
+By genus theory the $2$-rank of $\Cl(K)$ is one less than the number of prime
+discriminants dividing $D$; the fixed field of $\Cl(K)^2$ in $H$ is the genus
+field, and its maximal real subfield is the \emph{real genus field}.
+
+For an integral ideal $\m$ of $K$, $\Cl(\m)$ is the ray class group modulo
+$\m$, $K_\m$ is the ray class field, and
+$\sigma_\m\colon\Cl(\m)\xrightarrow{\ \sim\ }\Gal(K_\m/K)$ is the Artin map.
+Characters of a finite abelian group $G$ form the dual group $\widehat G$. For
+$\chi\in\widehat{\Cl(K)}$ and $\chi\in\widehat{\Cl(\m)}$ we write $L_K(s,\chi)$
+and $L_\m(s,\chi)$ for the associated Hecke $L$-functions.
+
+\begin{fact}[Nonvanishing]\label{fact:nonvanishing}
+If $\chi$ is a nontrivial character of $\Cl(K)$ or of $\Cl(\m)$, then
+$L(1,\chi)\neq0$; see \cite[Ch.~V, Thm.~2.4(b)]{Milne}.
+\end{fact}
+
+\subsection{The Kronecker eta invariant}
+
+\begin{definition}\label{def:F}
+For $A\in\Cl(K)$ represented by $[a,b,c]$ put
+\[
+  F(A)=\frac{|\eta(z_A)|^2}{\sqrt a}.
+\]
+This depends only on $A$, and $F(A^{-1})=F(A)$ because $z_{[a,-b,c]}=-\ol{z_{[a,b,c]}}$.
+For a nonprincipal character $\chi$ of $\Cl(K)$ put
+\[
+  \Lambda_\chi=\frac{\sqrt{|D|}}{2\pi}\,L_K(1,\chi).
+\]
+\end{definition}
+
+\begin{fact}[First Kronecker limit formula, character form]\label{fact:KLF}
+For every nonprincipal $\chi\in\widehat{\Cl(K)}$,
+\begin{equation}\label{eq:KLF}
+  \Lambda_\chi=-\sum_{A\in\Cl(K)}\chi(A)\log F(A);
+\end{equation}
+see \cite{BCZ}.
+\end{fact}
+
+\begin{fact}[Ramanathan]\label{fact:Ramanathan}
+Let $D=-5n$ with $5\,\|\,D$, and let $\p$ be the class of the prime above $5$.
+For $X_n=S(e^{-\pi/\sqrt{5n}})$ put $\RC_n=X_n^{-5}+11-X_n^5$. Then
+\[
+  \RC_n=5\sqrt5\Bigl(\frac{F(1)}{F(\p)}\Bigr)^3 ;
+\]
+this is Ramanathan's eta-quotient formula \cite{Ramanathan} in the
+normalization of \cite{Jha}.
+\end{fact}
+
+\subsection{Generalized Weber functions}
+Assume $5\mid D$ and $D$ odd. A \emph{$5$-system} is a choice, for each class
+$A\in\Cl(K)$, of a representative $[A_A,B_A,C_A]$ with
+\[
+  (A_A,5)=1,\qquad 5\mid C_A,\qquad B_A\equiv5\pmod{10}.
+\]
+If moreover $3\nmid D$, a \emph{$15$-system} is a choice of representatives with
+\[
+  \gcd(A_A,15)=1,\qquad 15\mid B_A,\qquad 5\mid C_A .
+\]
+Both kinds of systems exist (this is also checked directly in every example).
+
+\begin{fact}[Enge--Morain]\label{fact:EM}
+Let $\tau_A$ be the CM point of the representative chosen in a $5$-system.
+\begin{enumerate}[label=(\alph*)]
+  \item The values $\wf(\tau_A)^6$ lie in $H$, they are algebraic integers, and
+        $\sigma_B\bigl(\wf(\tau_A)^6\bigr)=\wf(\tau_{AB})^6$
+        \cite[Thm.~4.3 and Prop.~7.2]{EngeMorain}.
+  \item If $3\nmid D$, then for a $15$-system the values $\wf(\tau_A)^2$ already
+        lie in $H$ and are permuted in the same way \cite[\S6.1.1]{EngeMorain}.
+  \item $\wf$ belongs to the field $\mathcal F_{30}$ of modular functions of
+        level $30$ with Fourier coefficients in $\Q(e^{2\pi i/30})$
+        \cite[Thm.~3.2]{EngeMorain}; hence, by Shimura reciprocity
+        \cite[Thm.~2.2]{EngeMorain}, all values $\wf(\tau_A)$ above lie in the
+        ray class field of $K$ modulo $30$.
+\end{enumerate}
+\end{fact}
+
+\begin{fact}[Murty--Murty invariants]\label{fact:MM}
+Let $g_{\mathrm{MM}}(A)$ be the invariant of \cite{MurtyMurty} and put
+$\G(A)=(2\pi)^{12}g_{\mathrm{MM}}(A)$. Then
+\[
+  |\G(A)|=F(A)^{12},\qquad \frac{\G(A)}{\G(B)}\in H,\qquad
+  \sigma_C\Bigl(\frac{\G(A)}{\G(B)}\Bigr)=\frac{\G(CA)}{\G(CB)}
+\]
+for all $A,B,C\in\Cl(K)$ \cite[Props.~13--14]{MurtyMurty}.
+(For the ideal $\langle a,(-b+\sqrt D)/2\rangle$ one has norm $a$ and
+$\Delta(z)=(2\pi)^{12}\eta(z)^{24}$, and the factor $(2\pi)^{-12}$ in
+$g_{\mathrm{MM}}$ cancels the rescaling, leaving $a^{-6}\eta(z_A)^{24}$.)
+\end{fact}
+
+\subsection{Siegel--Ramachandra invariants}
+Let $\m$ be a nontrivial integral ideal, let $N(\m)$ be the smallest positive
+integer in $\m$, and let $C\in\Cl(\m)$. Choose an integral ideal $\cc\in C$ and
+write $\m\cc^{-1}=[\omega_1,\omega_2]$ with $\omega_1/\omega_2\in\mathfrak H$.
+If $N(\m)=a\omega_1+b\omega_2$ with $a,b\in\Z$, the
+\emph{Siegel--Ramachandra invariant} is
+\[
+  g_\m(C)=g_{(a/N(\m),\,b/N(\m))}(\omega_1/\omega_2)^{12N(\m)} ;
+\]
+it is independent of the choices \cite{KooYoon,Ramachandra}.
+
+\begin{fact}[Artin law]\label{fact:SR-Artin}
+$g_\m(C)\in K_\m$ and $g_\m(B)^{\sigma_\m(C)}=g_\m(BC)$ for all
+$B,C\in\Cl(\m)$ \cite[Prop.~3.3(ii)]{KooYoon}.
+\end{fact}
+
+\begin{fact}[Second Kronecker limit formula]\label{fact:KLF2}
+Let $\chi$ be a character of $\Cl(\m)$ of conductor $\m$ and put
+$S_\m(\chi)=\sum_{C\in\Cl(\m)}\chi(C)\log|g_\m(C)|$. Koo--Yoon
+\cite[Prop.~3.6]{KooYoon} express $L_\m(1,\chi)$ as an explicit multiple of
+$S_\m(\ol\chi)$; the multiple involves $\chi$ evaluated at the class of
+$\gamma\mathfrak d_K\m$ for an auxiliary $\gamma\in K$ with
+$\gamma\mathfrak d_K\m$ integral and prime to $\m$ (here $\mathfrak d_K=(\sqrt D)$
+is the different), a Gauss sum $T_\gamma(\ol\chi)$, the number $\omega(\m)$ of
+roots of unity congruent to $1$ modulo $\m$, and $N(\m)$. Moreover
+$S_\m(\chi)\neq0$ \cite[Rem.~3.7]{KooYoon}. The specialization used in this
+paper is written out in \eqref{eq:KY-special}.
+\end{fact}
+
+\begin{fact}[Morton]\label{fact:Morton}
+Let $D<-4$ be odd with $(D/5)=1$, let $v$ be odd with $v^2\equiv D\pmod{25}$,
+and let $w=(v+\sqrt D)/2$. If $\p$ is the prime above $5$ with $\p^2\mid(w)$ and
+$\m=\ol\p$, then $\xi=r(w/5)$ generates $K_\m$ over $K$, and the nontrivial
+element of $\Gal(K_\m/H)$ acts by $\xi\mapsto-1/\xi$
+\cite[Thm.~1.1 and p.~1211]{Morton}.
+\end{fact}

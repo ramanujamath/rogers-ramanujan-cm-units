@@ -1,0 +1,85 @@
+
+== Lemma 3.1 (odd cosine orthogonality)
+  [ok]   1 + 2 sum_{j=1}^{M-1} cos(k pi j/2M) cos(l pi j/2M) = M delta_{kl} for M <= 24
+
+== D = -155
+  [ok]   Cl(-155) = C4 = <[3, 1, 13]>
+  [ok]   g^(2M) = [5, 5, 9] is the ramified class of norm 5
+  [ok]   F(A) = F(A^-1)
+  [ok]   Lambda_k real and Lambda_{h-k} = Lambda_k
+  [ok]   Kronecker limit formula (3) = theta-series L_K(1,chi_k) for k in [1, 2, 3] (max dev 1.4e-15)
+  [ok]   Proposition 2.1 for every class C (max dev 2.8e-16)
+  [ok]   order-two case: log F(1)/F(p) = -(2/h) sum_{chi(p)=-1} Lambda_chi
+  [ok]   Theorem 3.2: (4) and (5) hold (dev 2.2e-16)
+  [ok]   Corollary 3.3 (Dirichlet-kernel form)
+  [ok]   (16): sum_t w_t zeta^{kt} = (1 - (-1)^k) Lambda_k
+  [ok]   (18): first Fourier coefficient of l_i is 48 Lambda_1 cos(2 pi j/h), Lambda_1 = 1.803583 > 0
+  [ok]   Proposition 4.2: S^-5 + 11 - S^5 = 5 sqrt5 e^(-3 d0) (C = 4.995707e-02)
+  [ok]   Proposition 4.2, second form (average of odd modes)
+
+== D = -95
+  [ok]   Cl(-95) = C8 = <[2, 1, 12]>
+  [ok]   g^(2M) = [5, 5, 6] is the ramified class of norm 5
+  [ok]   F(A) = F(A^-1)
+  [ok]   Lambda_k real and Lambda_{h-k} = Lambda_k
+  [ok]   Kronecker limit formula (3) = theta-series L_K(1,chi_k) for k in [1, 2, 3, 4] (max dev 9.9e-14)
+  [ok]   Proposition 2.1 for every class C (max dev 2.7e-15)
+  [ok]   order-two case: log F(1)/F(p) = -(2/h) sum_{chi(p)=-1} Lambda_chi
+  [ok]   Theorem 3.2: (4) and (5) hold (dev 1.8e-15)
+  [ok]   Corollary 3.3 (Dirichlet-kernel form)
+  [ok]   (16): sum_t w_t zeta^{kt} = (1 - (-1)^k) Lambda_k
+  [ok]   (18): first Fourier coefficient of l_i is 48 Lambda_1 cos(2 pi j/h), Lambda_1 = 1.555693 > 0
+  [ok]   Proposition 4.2: S^-5 + 11 - S^5 = 5 sqrt5 e^(-3 d0) (C = 2.701247e-01)
+  [ok]   Proposition 4.2, second form (average of odd modes)
+
+== D = -895
+  [ok]   Cl(-895) = C16 = <[2, 1, 112]>
+  [ok]   g^(2M) = [5, 5, 46] is the ramified class of norm 5
+  [ok]   F(A) = F(A^-1)
+  [ok]   Lambda_k real and Lambda_{h-k} = Lambda_k
+  [ok]   Kronecker limit formula (3) = theta-series L_K(1,chi_k) for k in [1, 2, 3, 7, 8] (max dev 3.6e-14)
+  [ok]   Proposition 2.1 for every class C (max dev 1.6e-14)
+  [ok]   order-two case: log F(1)/F(p) = -(2/h) sum_{chi(p)=-1} Lambda_chi
+  [ok]   Theorem 3.2: (4) and (5) hold (dev 1.1e-14)
+  [ok]   Corollary 3.3 (Dirichlet-kernel form)
+  [ok]   (16): sum_t w_t zeta^{kt} = (1 - (-1)^k) Lambda_k
+  [ok]   (18): first Fourier coefficient of l_i is 48 Lambda_1 cos(2 pi j/h), Lambda_1 = 10.802306 > 0
+  [ok]   Proposition 4.2: S^-5 + 11 - S^5 = 5 sqrt5 e^(-3 d0) (C = 8.578733e-07)
+  [ok]   Proposition 4.2, second form (average of odd modes)
+
+== D = -3295
+  [ok]   Cl(-3295) = C32 = <[2, -1, 412]>
+  [ok]   g^(2M) = [5, 5, 166] is the ramified class of norm 5
+  [ok]   F(A) = F(A^-1)
+  [ok]   Lambda_k real and Lambda_{h-k} = Lambda_k
+  [ok]   Kronecker limit formula (3) = theta-series L_K(1,chi_k) for k in [1, 2, 3, 15, 16] (max dev 3.4e-13)
+  [ok]   Proposition 2.1 for every class C (max dev 3.4e-14)
+  [ok]   order-two case: log F(1)/F(p) = -(2/h) sum_{chi(p)=-1} Lambda_chi
+  [ok]   Theorem 3.2: (4) and (5) hold (dev 2.6e-14)
+  [ok]   Corollary 3.3 (Dirichlet-kernel form)
+  [ok]   (16): sum_t w_t zeta^{kt} = (1 - (-1)^k) Lambda_k
+  [ok]   (18): first Fourier coefficient of l_i is 48 Lambda_1 cos(2 pi j/h), Lambda_1 = 26.733722 > 0
+  [ok]   Proposition 4.2: S^-5 + 11 - S^5 = 5 sqrt5 e^(-3 d0) (C = 2.712058e-14)
+  [ok]   Proposition 4.2, second form (average of odd modes)
+
+== D = -8495
+  [ok]   Cl(-8495) = C64 = <[2, -1, 1062]>
+  [ok]   g^(2M) = [5, 5, 426] is the ramified class of norm 5
+  [ok]   F(A) = F(A^-1)
+  [ok]   Lambda_k real and Lambda_{h-k} = Lambda_k
+  [ok]   Kronecker limit formula (3) = theta-series L_K(1,chi_k) for k in [1, 2, 3, 31, 32] (max dev 2.4e-13)
+  [ok]   Proposition 2.1 for every class C (max dev 8.7e-14)
+  [ok]   order-two case: log F(1)/F(p) = -(2/h) sum_{chi(p)=-1} Lambda_chi
+  [ok]   Theorem 3.2: (4) and (5) hold (dev 2.7e-13)
+  [ok]   Corollary 3.3 (Dirichlet-kernel form)
+  [ok]   (16): sum_t w_t zeta^{kt} = (1 - (-1)^k) Lambda_k
+  [ok]   (18): first Fourier coefficient of l_i is 48 Lambda_1 cos(2 pi j/h), Lambda_1 = 37.925506 > 0
+  [ok]   Proposition 4.2: S^-5 + 11 - S^5 = 5 sqrt5 e^(-3 d0) (C = 8.840027e-24)
+  [ok]   Proposition 4.2, second form (average of odd modes)
+
+== Lemma 4.1 survey
+  [ok]   all 140 discriminants -20000 < D = -5n < 0 (n odd) with Cl = C_4M and p = g^2M have n = l prime, l = 3 mod 4, l != 3
+  [info] first such D: [-55, -95, -155, -295, -355, -395, -655, -695, -755, -895, -955, -995]
+  [ok]   the paper's examples are among them
+
+-- check_cosine_transform: 68 passed, 0 failed
